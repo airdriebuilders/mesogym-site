@@ -10,4 +10,27 @@ s(true);window.addEventListener('resize',function(){s(false)});
 window.addEventListener('orientationchange',function(){setTimeout(function(){h=0;s(true)},300)});})();
 
 /* Subscribe links carry the chosen currency to app.mesogym.com/subscribe. */
-(function(){try{var c=localStorage.getItem("mesolab-currency");if(/^(GBP|USD|CAD|AUD|NZD)$/.test(c||""))document.querySelectorAll("[data-sub-link]").forEach(function(a){var pl=a.getAttribute("data-plan");a.href="https://app.mesogym.com/subscribe?cur="+c+(pl?"&plan="+pl:"")})}catch(e){}})();
+(function(){try{var c=localStorage.getItem("mesogym-currency")||localStorage.getItem("mesolab-currency");if(/^(GBP|USD|CAD|AUD|NZD)$/.test(c||""))document.querySelectorAll("[data-sub-link]").forEach(function(a){var pl=a.getAttribute("data-plan");a.href="https://app.mesogym.com/subscribe?cur="+c+(pl?"&plan="+pl:"")})}catch(e){}})();
+
+/* Nov 26 2026: when a page comes back from the back/forward cache, drop any focus left on the tapped link or button. */
+window.addEventListener('pageshow', function (e) { if (e.persisted && document.activeElement && document.activeElement !== document.body) document.activeElement.blur(); });
+
+/* Gymbot website widget (dev preview). Loads CSS/JS after the page menu is ready. */
+(function(){
+  if (window.__mesogymGymbotLoading) return;
+  window.__mesogymGymbotLoading = true;
+  var l=document.createElement('link');
+  l.rel='stylesheet';
+  l.href='/gymbot.css?v=4';
+  document.head.appendChild(l);
+  var s=document.createElement('script');
+  s.src='/gymbot.js?v=7';
+  s.defer=true;
+  document.head.appendChild(s);
+})();
+
+/* Back to top button on long pages (dev preview). */
+(function(){if(window.__mgTopLoading)return;window.__mgTopLoading=true;var s=document.createElement('script');s.src='/totop.js?v=3';s.defer=true;document.head.appendChild(s);})();
+
+/* Store links config (App Store link). */
+(function(){if(window.__mgAppLinks)return;window.__mgAppLinks=true;var s=document.createElement('script');s.src='/app-links.js?v=1';s.defer=true;document.head.appendChild(s);})();

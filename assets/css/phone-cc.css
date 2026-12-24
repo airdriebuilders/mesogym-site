@@ -2,7 +2,7 @@
 .cc-row{position:relative;display:flex;gap:8px;align-items:stretch}
 .cc-row input[type="tel"]{flex:1 1 auto;min-width:0}
 .cc-btn{flex:none;width:112px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 10px;border-radius:12px;border:1px solid rgba(41,182,246,.45);background:rgba(5,7,13,.6);color:#fff;font:inherit;font-size:1rem;font-weight:700;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.cc-btn:hover{border-color:#29b6f6}
+@media (hover:hover){.cc-btn:hover{border-color:#29b6f6}}
 .cc-btn:focus-visible,.cc-search:focus-visible{outline:2px solid #29b6f6;outline-offset:2px}
 .cc-flag{font-size:1.2rem;line-height:1}
 .cc-dial{font-variant-numeric:tabular-nums}

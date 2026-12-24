@@ -164,7 +164,7 @@ html:not(.pp-js) .pp-toggle-row{display:none}
 .pp-jump ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s2);padding:0;margin:var(--s4) auto 0}
 .pp-jump a{display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:999px;border:1px solid rgba(var(--accent-rgb),.3);color:var(--text);text-decoration:none;font-weight:700;font-size:.9rem;position:relative}
 .pp-jump a::after{content:'';position:absolute;inset:-4px 0}
-.pp-jump a:hover{border-color:var(--sky);color:var(--sky)}
+@media (hover:hover){.pp-jump a:hover{border-color:var(--sky);color:var(--sky)}}
 
 /* ── steps (vertical, inside a feature) ── */
 .pp .lp-steps.pp-steps-v{grid-template-columns:1fr!important;gap:var(--s5);margin-top:var(--s5)}
@@ -222,7 +222,7 @@ html:not(.pp-js) .pp-toggle-row{display:none}
 .pp .plate.p15{color:#062033!important;text-shadow:none!important}
 .pp-contact-side{display:grid;gap:var(--s4)}
 .pp-reach{display:flex;align-items:center;gap:var(--s4);text-decoration:none;color:var(--text);min-height:44px;transition:border-color .15s}
-.pp-reach:hover{border-color:var(--sky)}
+@media (hover:hover){.pp-reach:hover{border-color:var(--sky)}}
 .pp-reach svg{width:44px;height:44px;flex:none;padding:10px;border-radius:12px;background:rgba(var(--accent-rgb),.16);fill:none;stroke:var(--sky);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;box-sizing:border-box}
 .pp-reach > span{display:grid;gap:2px;min-width:0}
 .pp-reach strong{font-size:1.05rem}
@@ -350,7 +350,7 @@ html:not(.pp-js) .pp-toggle-row{display:none}
 .pd-rel strong{color:var(--sky)}
 .pd-rel span{color:var(--muted);font-size:.9rem}
 .pd-rel svg{position:absolute;right:16px;top:50%;width:20px;height:20px;margin-top:-10px;fill:none;stroke:var(--sky);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.pd-rel:hover{border-color:var(--sky)}
+@media (hover:hover){.pd-rel:hover{border-color:var(--sky)}}
 .pd-rel:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .pd #price .pp-soft{margin-top:var(--s4)}
 

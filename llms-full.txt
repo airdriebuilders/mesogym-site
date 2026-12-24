@@ -1,0 +1,810 @@
+# Meso Gym
+
+> Meso Gym is a hypertrophy and cardio training app for iPhone, Android and web. It plans your training, gives every workout a clear target, and uses how each workout went to set the next week. Hypertrophy comes first: mesocycles with a target weight and RIR (reps in reserve) for every set, adjusted from your pump, soreness and workload ratings. Cardio works the same way: a cardio week built around your goal (Lose fat, Support my lifting or Maintain) and your age. Personal trainers and gyms use it to coach clients and members. Built by an independent developer in the UK.
+
+## Who it’s for
+
+- Lifters who want to build muscle with structured, progressive hypertrophy blocks, including people looking for an alternative to the RP Hypertrophy app: https://mesogym.com/hypertrophy-app.html
+- Anyone who wants an adaptive cardio plan, to lose fat, maintain fitness, or support their lifting, on 29 cardio exercises: gym machines, runs, walks, hikes, and swims: https://mesogym.com/cardio.html
+- Households who want one subscription for up to 5 people (Family plan): https://mesogym.com/family-plan.html
+- Personal trainers and studios who program clients online: https://mesogym.com/for-coaches.html
+- Gyms and gym groups that want a branded workout app for every member: https://mesogym.com/workout-app-for-gyms.html
+
+## Hypertrophy
+
+- Mesocycles of 4, 5 or 6 working weeks plus a deload. Build it for me plans a whole block from four questions, or start from a template or your own exercises.
+- An RIR target on every exercise, with a suggested weight for each set.
+- Pump, soreness and workload feedback after each workout; Meso Gym adds or removes sets for that day next week and shows what changed and why.
+- Muscle priorities: Emphasize, Grow, or Maintain per muscle.
+- Progress charts, personal records, a Power Level score, and progress photos.
+- Rest and interval timer, and over 340 exercise demos.
+- Import from RP: bring your RP Hypertrophy app history (finished mesocycles, logged sets and unstarted plans) into Meso Gym.
+
+## Cardio
+
+- Pick a goal: Lose fat, Support my lifting, or Maintain. Meso Gym plans your cardio week (days and minutes) around the goal and your age.
+- Lose fat is a fuller week with one harder day until age 60. Maintain is about three sessions of about 50 minutes. Support my lifting is one or two short, easy sessions of about 10 to 20 minutes after lifting, on a bike, rower, elliptical, or swim, placed on a lifting day without leg work where possible.
+- It steps up only when a session felt manageable, and adds an easier week after a few harder ones. From age 45 increases are about three quarters, and from 60 about half.
+- A cardio timer for gym machines, runs, walks, hikes, rides, and swims. Calorie numbers are rough estimates.
+- Cardio has its own plan, progress, history, and help, in the same app as hypertrophy.
+
+## Coaches and gyms
+
+- Clients join by invite code and get full Meso Gym Pro. Trainers see every set clients log, who needs them today, check-ins and progress on the trainer dashboard in the Android app and the web app (not the iPhone app).
+- Trainers can set their own coaching tiers and prices, and clients pay them through the trainer’s own Stripe account.
+- Gym plans add owner and manager views, shared templates, branding, QR front-desk check-in (Large Gym) and multi-site views (Corporate).
+- Studio, Small Gym, Large Gym and Corporate include branded NFC plaques with the gym’s logo for the gym floor, past the front desk. Free members who don’t have a trainer tap once every 30 days inside the gym to keep their free Meso Gym access active. Paying PT clients don’t need to tap. The plaques work alongside the gym’s existing door and billing software. Built to prevent sharing: each plaque uses an NTAG 424 DNA chip, and every tap creates a one-time signed link, so a tap can’t be shared or forwarded.
+
+## Platforms
+
+- iPhone: App Store, https://apps.apple.com/app/id6821985919
+- Android: Google Play, https://play.google.com/store/apps/details?id=com.mesolab.app
+- Web app: sign in on any browser with your Meso Gym account at https://app.mesogym.com
+- Training is saved on your phone and syncs to your account when you sign in. It works offline. Photos in the Photos tab stay on the phone. If you have a coach, the check-in photos you share with them are sent to them.
+
+## Prices
+
+Prices on the website follow your browser and show in your own currency. Website plans cost less than the same plan bought through the App Store or Google Play, and the pricing page shows the saving as a percentage. Store prices can differ by country; your store shows the exact price. There is no lifetime plan. Plans: Individual, Family (up to 5 people), PT Starter, Pro Trainer, Studio, Small Gym, Large Gym and Corporate (priced per location). Current prices: https://mesogym.com/pricing.html
+
+## Key pages
+
+- [Home](https://mesogym.com/)
+- [Hypertrophy app](https://mesogym.com/hypertrophy-app.html)
+- [Cardio](https://mesogym.com/cardio.html)
+- [Cardio plans](https://mesogym.com/cardio-plans.html)
+- [Cardio workouts](https://mesogym.com/cardio-workouts.html)
+- [Cardio progress](https://mesogym.com/cardio-progress.html)
+- [For coaches and personal trainers](https://mesogym.com/for-coaches.html)
+- [For gyms](https://mesogym.com/workout-app-for-gyms.html)
+- [Pricing](https://mesogym.com/pricing.html)
+- [All plans](https://mesogym.com/plans.html)
+- [Family plan](https://mesogym.com/family-plan.html)
+- [Trainer plans](https://mesogym.com/trainer-plans.html)
+- [All features](https://mesogym.com/features/)
+- [Getting started](https://mesogym.com/getting-started.html)
+- [Download](https://mesogym.com/download.html)
+- [Build your mesocycle](https://mesogym.com/build-your-mesocycle.html)
+- [Log every set](https://mesogym.com/log-every-set.html)
+- [Training that adapts](https://mesogym.com/training-that-adapts.html)
+- [See your progress](https://mesogym.com/see-your-progress.html)
+- [Training guide](https://mesogym.com/training-guide.html)
+- [FAQ](https://mesogym.com/faq.html)
+- [Try the demo (no sign-up, nothing saved)](https://mesogym.com/try-demo.html)
+- [Switch from RP](https://mesogym.com/switch-from-rp.html)
+- [About](https://mesogym.com/about.html)
+- [Press kit](https://mesogym.com/press.html)
+- [Support](https://mesogym.com/support.html)
+- [Contact](https://mesogym.com/contact.html)
+
+## Comparisons
+
+Each comparison page shows the date it was last checked.
+
+- [RP Hypertrophy app alternatives (2026): 5 apps compared](https://mesogym.com/rp-hypertrophy-alternatives.html)
+- [RP Hypertrophy alternative](https://mesogym.com/rp-hypertrophy-alternative.html)
+- [Best mesocycle app (2026): 5 apps compared](https://mesogym.com/best-mesocycle-app.html)
+- [Best app for cardio and lifting (2026): 4 apps compared](https://mesogym.com/best-app-for-cardio-and-lifting.html)
+- [Best personal trainer app (2026): automatic progression](https://mesogym.com/best-personal-trainer-app.html)
+- [Runna alternative (2026): Meso Gym vs Runna compared](https://mesogym.com/runna-alternative.html)
+- [Peloton app alternative (2026): Meso Gym vs Peloton](https://mesogym.com/peloton-app-alternative.html)
+- [TrainerRoad alternative (2026): Meso Gym vs TrainerRoad](https://mesogym.com/trainerroad-alternative.html)
+- [Trainerize alternative (2026): Meso Gym vs Trainerize](https://mesogym.com/trainerize-alternative.html)
+- [TrueCoach alternatives (2026): Meso Gym vs TrueCoach](https://mesogym.com/truecoach-alternatives.html)
+- [Everfit alternative (2026): Meso Gym vs Everfit](https://mesogym.com/everfit-alternative.html)
+- [Meso Gym vs Alpha Progression (2026): price and features](https://mesogym.com/meso-gym-vs-alpha-progression.html)
+- [Meso Gym vs Hevy (2026): hypertrophy app compared](https://mesogym.com/meso-gym-vs-hevy.html)
+- [Meso Gym vs JEFIT (2026): mesocycles, price, and features](https://mesogym.com/meso-gym-vs-jefit.html)
+- [Meso Gym vs Mesostrength (2026): price and features compared](https://mesogym.com/meso-gym-vs-mesostrength.html)
+- [Strong app alternative for hypertrophy: Meso Gym vs Strong](https://mesogym.com/meso-gym-vs-strong.html)
+
+## Help
+
+- Help Center, step-by-step help for every feature: https://mesogym.com/help/
+
+### Cardio help
+
+Calories shown are rough estimates.
+
+- [Lose fat with cardio](https://mesogym.com/help/lose-fat-with-cardio.html)
+- [Maintain with cardio](https://mesogym.com/help/maintain-with-cardio.html)
+- [Support my lifting with cardio](https://mesogym.com/help/build-muscle-and-cardio.html)
+- [Longer sessions](https://mesogym.com/help/longer-cardio-sessions.html)
+- [Faster sessions](https://mesogym.com/help/faster-cardio-sessions.html)
+- [Cardio before breakfast?](https://mesogym.com/help/cardio-before-breakfast.html)
+- [Food, drink, and recovery](https://mesogym.com/help/food-drink-and-recovery.html)
+- [Cardio before or after hypertrophy?](https://mesogym.com/help/cardio-before-or-after-lifting.html)
+- [What a calorie estimate means](https://mesogym.com/help/cardio-calorie-estimates.html)
+- [Fat used is not fat lost](https://mesogym.com/help/fat-used-is-not-fat-lost.html)
+- [How cardio progresses you](https://mesogym.com/help/how-cardio-progresses.html)
+- [How your answers change cardio](https://mesogym.com/help/how-answers-change-cardio.html)
+- [Cardio settings](https://mesogym.com/help/cardio-settings.html)
+- [Using the cardio timer](https://mesogym.com/help/cardio-timer.html)
+- [How your goal and age shape cardio](https://mesogym.com/help/cardio-goal-and-age.html)
+
+### All other help articles
+
+- [About you and Health check for your coach](https://mesogym.com/help/about-you.html)
+- [Your account and Pro access](https://mesogym.com/help/account-leave.html)
+- [Badge shelf: Badges for real training milestones](https://mesogym.com/help/badge-shelf.html)
+- [Log body weight and measurements](https://mesogym.com/help/body-stats.html)
+- [Add your logo and brand to the client app](https://mesogym.com/help/branding.html)
+- [Build your own hypertrophy meso in steps](https://mesogym.com/help/build-meso.html)
+- [Change your email or download your data](https://mesogym.com/help/change-email-data.html)
+- [Send your coach a form check video](https://mesogym.com/help/client-form-checks.html)
+- [Build or assign a client’s meso](https://mesogym.com/help/client-meso.html)
+- [Message your coach in the app](https://mesogym.com/help/client-messages.html)
+- [A client’s overview page for coaches](https://mesogym.com/help/client-overview.html)
+- [Client payments, requests and tier changes](https://mesogym.com/help/client-payments.html)
+- [Video call your coach from the app](https://mesogym.com/help/client-video-call.html)
+- [Your clients list for personal trainers](https://mesogym.com/help/clients-list.html)
+- [Coach alerts for messages, payments and PRs](https://mesogym.com/help/coach-alerts.html)
+- [Review client weekly check-ins as a coach](https://mesogym.com/help/coach-checkins.html)
+- [Change one day or every week of a meso](https://mesogym.com/help/coach-edit-scope.html)
+- [Your coach’s meso on your Train screen](https://mesogym.com/help/coach-meso.html)
+- [See a client’s strength and volume progress](https://mesogym.com/help/coach-progress.html)
+- [First-Time tips for coaches and show tips again](https://mesogym.com/help/coach-tips.html)
+- [Your own training on a Meso Gym trainer plan](https://mesogym.com/help/coach-train.html)
+- [Changing your workout when you have a coach](https://mesogym.com/help/coached-changes.html)
+- [Coaching requests from Find a coach](https://mesogym.com/help/coaching-requests.html)
+- [Connect Stripe and take client payments](https://mesogym.com/help/connect-stripe.html)
+- [Deload week and meso complete explained](https://mesogym.com/help/deload-complete.html)
+- [Edit a client’s program and change requests](https://mesogym.com/help/edit-program.html)
+- [Family chat and video calls on the Family plan](https://mesogym.com/help/family-chat.html)
+- [Family plan: One plan for up to 5 people](https://mesogym.com/help/family.html)
+- [Form checks: Review client lift videos](https://mesogym.com/help/form-checks.html)
+- [Working as a trainer in a gym on Meso Gym](https://mesogym.com/help/gym-as-trainer.html)
+- [Assign gym clients to your trainers](https://mesogym.com/help/gym-assign-clients.html)
+- [Invite and remove trainers in your gym](https://mesogym.com/help/gym-invite-trainers.html)
+- [The Gym plan: Run a team of trainers](https://mesogym.com/help/gym-overview.html)
+- [What each Meso Gym business plan includes](https://mesogym.com/help/gym-plans-compared.html)
+- [Trainers in your gym and who they coach](https://mesogym.com/help/gym-trainers.html)
+- [Client health checks and pain reports](https://mesogym.com/help/health-pain.html)
+- [Rest and interval timer between sets](https://mesogym.com/help/interval-timer.html)
+- [Invite clients with a code or email](https://mesogym.com/help/invite-codes.html)
+- [Your join link: One link for every new client](https://mesogym.com/help/join-link.html)
+- [Log joint pain during a workout](https://mesogym.com/help/joint-pain.html)
+- [Log every set: Weight, reps, and RIR](https://mesogym.com/help/logging-sets.html)
+- [Message several clients at once](https://mesogym.com/help/message-several.html)
+- [Messages: Chat with your clients in the app](https://mesogym.com/help/messages.html)
+- [Missed workouts: Spot patterns and reschedule](https://mesogym.com/help/missed-workouts.html)
+- [Move a workout to another day of the week](https://mesogym.com/help/move-day.html)
+- [Needs attention: Who needs you today](https://mesogym.com/help/needs-attention.html)
+- [Open your client’s app to see and edit their plan](https://mesogym.com/help/open-client-app.html)
+- [Pay your coach by card in the app](https://mesogym.com/help/pay-coach.html)
+- [Camera, photos and notification permissions](https://mesogym.com/help/permissions.html)
+- [Your Plan tab and past mesocycles](https://mesogym.com/help/plan-mesos.html)
+- [Your trainer plan and client seats](https://mesogym.com/help/plan-seats.html)
+- [Set your coaching prices and tiers](https://mesogym.com/help/prices.html)
+- [Coach profile and Find a coach listing](https://mesogym.com/help/profile-listing.html)
+- [Programs and meso templates for coaches](https://mesogym.com/help/programs.html)
+- [Take progress photos to see your change](https://mesogym.com/help/progress-photos.html)
+- [The Progress tab: Strength, volume, and badges](https://mesogym.com/help/progress-tab.html)
+- [Set your weekly check-in questions](https://mesogym.com/help/questionnaire.html)
+- [Read receipts: Sent, Delivered and Seen](https://mesogym.com/help/read-receipts.html)
+- [Payments and receipts in Meso Gym](https://mesogym.com/help/receipts.html)
+- [Refund a client payment in full or in part](https://mesogym.com/help/refunds.html)
+- [Remove a client and free their place](https://mesogym.com/help/remove-client.html)
+- [Add or remove an exercise from a workout](https://mesogym.com/help/remove-exercise.html)
+- [See as client: View the app as your client](https://mesogym.com/help/see-as-client.html)
+- [Settings, units, landmarks, and backups](https://mesogym.com/help/settings-backup.html)
+- [Share a branded demo with possible clients](https://mesogym.com/help/share-demo.html)
+- [Skip or move a workout you can’t do today](https://mesogym.com/help/skip-move.html)
+- [Sort exercises to change your workout order](https://mesogym.com/help/sort-exercises.html)
+- [Start a workout and the soreness check](https://mesogym.com/help/start-workout.html)
+- [Swap an exercise for today or your meso](https://mesogym.com/help/swap-exercise.html)
+- [Things to do today on your Train screen](https://mesogym.com/help/todo-today.html)
+- [Choose a username and sign in with it](https://mesogym.com/help/usernames.html)
+- [Video calls with clients inside the app](https://mesogym.com/help/video-calls.html)
+- [Send voice notes in chat, up to 2 minutes](https://mesogym.com/help/voice-notes.html)
+- [Weekly check-in in Meso Gym](https://mesogym.com/help/weekly-checkin.html)
+- [Weekly consistency for coached clients](https://mesogym.com/help/weekly-consistency.html)
+- [Feedback after a workout sets next week](https://mesogym.com/help/workout-feedback.html)
+
+## Contact
+
+- https://mesogym.com/contact.html, WhatsApp +44 7405 725097.
+
+
+## Questions and answers
+
+Answers from the FAQ sections of the site. Prices follow your browser and show in your own currency. See Prices above.
+
+### What is a mesocycle?
+
+A block of training, usually 4 to 6 weeks, where the work builds week by week and then drops for a deload week so you recover. Meso Gym plans your training in mesocycles: 4, 5, or 6 working weeks plus a deload.
+Source: https://mesogym.com/
+
+### What does RIR mean?
+
+Reps in reserve: how many more reps you could have done before failure. Meso Gym gives every workout an RIR target, starting easier and getting closer to failure as the block goes on.
+Source: https://mesogym.com/
+
+### How does Meso Gym decide next week’s sets and weights?
+
+From your feedback for each muscle: how sore it was before the workout, and the pump and workload you rated after it. It adds a set, holds or backs off, adjusts the weights to match your reps, and shows you every change with the reason.
+Source: https://mesogym.com/
+
+### Does Meso Gym do cardio?
+
+Yes. It plans your cardio week around a goal (Lose fat, Support my lifting or Maintain) and your age, and steps up when a session felt manageable.
+Source: https://mesogym.com/
+
+### Is there a free trial?
+
+Yes. Individual comes with a 7-day free Pro trial. Cancel before it ends and you won’t be charged.
+Source: https://mesogym.com/
+
+### Does it work on iPhone, Android and computers?
+
+Yes. Meso Gym is on the App Store, Google Play and the web at app.mesogym.com. Sign in with your Meso Gym account and your training syncs between them.
+Source: https://mesogym.com/
+
+### Can I import my data from RP Hypertrophy?
+
+Yes. Export your data from the RP Hypertrophy app, then choose the file in Meso Gym under Settings › Backup › Import from RP. Finished mesocycles come across with their logged sets, and unstarted plans become templates. Step-by-step guide.
+Source: https://mesogym.com/
+
+### Can I use kg or lb?
+
+Both. Set your default unit in Settings, and choose kg or lb for each mesocycle when you build it.
+Source: https://mesogym.com/
+
+### I’m a personal trainer. How do my clients join?
+
+Subscribe to a trainer plan on our website, then create an invite code for each client. They sign in on their own phone, enter the code and get full Meso Gym Pro while your plan is active. See trainer plans.
+Source: https://mesogym.com/
+
+### What is hypertrophy training?
+
+Training to grow muscle (hypertrophy). You do enough hard sets for each muscle, close to failure, and add a little more over time. Meso Gym plans that for you, week by week.
+Source: https://mesogym.com/hypertrophy-app.html
+
+### How does Meso Gym decide next week?
+
+From your feedback for each muscle: how sore it still was before the workout, and the pump and workload you rate after it. It adds a set, holds steady or backs off, adjusts the weights to match your reps, and shows you every change with the reason.
+Source: https://mesogym.com/hypertrophy-app.html
+
+### Can I import my RP Hypertrophy data?
+
+Yes. Export your data from the RP Hypertrophy app, then choose the file in Meso Gym under Settings › Backup › Import from RP. Step-by-step guide.
+Source: https://mesogym.com/hypertrophy-app.html
+
+### Can I add cardio to a muscle-building plan?
+
+Yes. Pick Support my lifting as your cardio goal and you get one or two short, easy sessions after lifting, so cardio supports your training instead of competing with it. See cardio.
+Source: https://mesogym.com/hypertrophy-app.html
+
+### Is cardio in Meso Gym?
+
+Yes. Open Meso Gym, tap Cardio on the Train screen, then Build it for me or build your own plan.
+Source: https://mesogym.com/cardio.html
+
+### How does Meso Gym plan my cardio?
+
+Pick a goal (Lose fat, Support my lifting or Maintain), how used to cardio you are, how many days you can do and where you train. Build it for me suggests a week you can actually do, and you can change any day before you save it.
+Source: https://mesogym.com/cardio.html
+
+### How many cardio sessions will I do?
+
+It depends on your goal and age. Lose fat is three or four sessions of about 50 to 60 minutes. Maintain is three sessions of about 50 minutes. Support my lifting is one or two short, easy sessions of about 10 to 20 minutes after lifting.
+Source: https://mesogym.com/cardio.html
+
+### Does cardio get harder over time?
+
+Yes, a little at a time. When you hit your target and it felt manageable, the next workout can get a bit longer or a bit harder. After three or four harder weeks you get an easier week to recover.
+Source: https://mesogym.com/cardio.html
+
+### Will cardio hurt my muscle gains?
+
+Not if you plan it. With the Support my lifting goal, cardio stays short and easy and goes after your lifting, so it supports your training instead of competing with it.
+Source: https://mesogym.com/cardio.html
+
+### Which cardio exercises can I do?
+
+28 of them, from the rower, treadmill, and bikes to running, swimming, hiking, and rucking. You can also add your own.
+Source: https://mesogym.com/cardio.html
+
+### Are the calories exact?
+
+No. A calorie number is a rough estimate from your minutes, body weight and a workload the app can use. It is not a measurement, and it is not grams of fat lost.
+Source: https://mesogym.com/cardio.html
+
+### How do my clients join?
+
+Subscribe to a trainer plan on our website, then send each client an invite code or your join link. They sign in on their own phone, enter the code and get full Meso Gym Pro while your plan is active.
+Source: https://mesogym.com/for-coaches.html
+
+### Do my clients need to pay for Meso Gym?
+
+No. Every client you invite gets Meso Gym Pro while your plan is active. They pay you for coaching, not us.
+Source: https://mesogym.com/for-coaches.html
+
+### How do clients pay me for coaching?
+
+Through your own Stripe account. Meso Gym never touches your coaching money. You see, refund and cancel payments in your Stripe Dashboard.
+Source: https://mesogym.com/for-coaches.html
+
+### Can I coach from my computer?
+
+Yes. The trainer dashboard runs in the web app on any computer and in the Android app.
+Source: https://mesogym.com/for-coaches.html
+
+### How many clients can I coach?
+
+PT Starter covers up to 4 clients and Pro Trainer up to 9. Studio, Small Gym, Large Gym, and Corporate cover teams and gyms. See prices.
+Source: https://mesogym.com/for-coaches.html
+
+### Can I send cardio to clients?
+
+Yes. A coach can build a cardio plan for a client and send it, the same way as a meso.
+Source: https://mesogym.com/for-coaches.html
+
+### Is Meso Gym management software?
+
+No, and that’s on purpose. Meso Gym doesn’t do memberships, billing, class timetables, or door access. It works alongside the gym management software and class booking app you already use and adds what they don’t do: proper training programs for every member.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Do members pay anything?
+
+No. Every member or client on your plan gets full Meso Gym Pro on their own phone or the web, for as long as your plan is active.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Is it a white label app?
+
+Your gym’s logo and colors appear in every member’s app and on your coaches’ emails. The app itself is Meso Gym on the App Store and Google Play, so there’s no separate app to publish or wait for.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Can members train without a coach?
+
+Yes. Build it for me plans a whole block from four questions, and every program adjusts each week from what the member logs. Members who want more can be coached by one of your trainers.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Which training goals does it cover?
+
+Hypertrophy, Strength and Toning. It’s built for lifting in the gym.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Which devices does it work on?
+
+Members use iPhone, Android or the web. Coaches and owners manage clients in the Android app or the web app.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### We have several gyms. Which plan do we need?
+
+Corporate: priced per location, with a lower price for each extra location. Each location is verified and paid into its own Stripe account. Send us the Ask about Corporate form on this page and we’ll set it up with you.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Can I move members between coaches?
+
+Yes. Move a member to another coach and their history, chat and check-ins move with them.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Which currency can I pay in?
+
+GBP, USD, CAD, AUD, or NZD. Choose one above and checkout charges in that currency.
+Source: https://mesogym.com/workout-app-for-gyms.html
+
+### Why is it cheaper here than in the app?
+
+Website plans cost less than the same plan bought through the App Store or Google Play. The pricing page shows the saving as a percentage, in your own currency. Sign in with the same Meso Gym account and the app unlocks straight away.
+Source: https://mesogym.com/pricing.html
+
+### Monthly or yearly?
+
+Pick either at checkout. Yearly works out cheaper than 12 months.
+Source: https://mesogym.com/pricing.html
+
+### How do I cancel or change my plan?
+
+Use Manage subscription on the subscribe page to change your card, see invoices or cancel. Canceling keeps your plan until the end of the period you’ve paid for.
+Source: https://mesogym.com/pricing.html
+
+### Which currency will I pay in?
+
+Choose GBP, USD, CAD, AUD or NZD above and checkout charges in that currency.
+Source: https://mesogym.com/pricing.html
+
+### Do my clients or family pay anything?
+
+No. Everyone you invite gets Meso Gym Pro on your plan.
+Source: https://mesogym.com/pricing.html
+
+### Which plan do I need as a personal trainer?
+
+PT Starter covers you plus up to 4 clients and Pro Trainer covers you plus 9. If you work with other trainers, Studio adds up to 3 more trainers with their own logins and up to 20 members. Need more than 3 trainers? Small Gym includes 10.
+Source: https://mesogym.com/pricing.html
+
+### Which plan do I need for my gym?
+
+Small Gym is for up to 100 members and includes 10 trainers. Large Gym is for one location with over 100 members and includes 20 trainers. Corporate is for a group with several locations and includes 40 trainers at each verified location. Each tier includes everything in the one before it.
+Source: https://mesogym.com/pricing.html
+
+### How many trainers does each gym plan include?
+
+Studio includes up to 3 trainers and up to 20 members. Small Gym includes 10 trainers and up to 100 members. Large Gym includes 20 trainers for one location with over 100 members. Corporate includes 40 trainers at each verified location.
+Source: https://mesogym.com/pricing.html
+
+### What is the branded NFC gym-floor plaque?
+
+Gyms and studios on Studio, Small Gym, Large Gym and Corporate can put branded NFC plaques with their logo on the training floor, past the front desk. Free members who don’t have a trainer tap the plaque with their phone once every 30 days inside the gym to keep their free Meso Gym access active. Paying PT clients don’t need to tap. The plaques work alongside the gym’s existing door and billing software. Built to prevent sharing: each plaque uses an NTAG 424 DNA chip, and every tap creates a one-time signed link, so a tap can’t be shared or forwarded.
+Source: https://mesogym.com/faq.html
+
+### What is the difference between the gym plans?
+
+Studio is for a small team: up to 3 trainers and up to 20 members. Small Gym is for up to 100 members and 10 trainers, and adds the owner dashboard and the Manager role. Large Gym is for one location with over 100 members and 20 trainers, and adds trainer and client stats, QR check-in and retention reporting. Corporate is for a group with several locations, with 40 trainers at each verified location and views across every location.
+Source: https://mesogym.com/pricing.html
+
+### Can I add extra trainer places to my gym plan?
+
+Need more trainers? Ask us.
+Source: https://mesogym.com/pricing.html
+
+### Does a manager use up a trainer place?
+
+Not if the manager only manages. A manager who only manages the team and doesn’t coach clients doesn’t use a trainer place. A manager who also coaches clients uses a trainer place.
+Source: https://mesogym.com/pricing.html
+
+### Is there a client limit for each trainer?
+
+Yes. As the owner, you set a client limit for each trainer. It’s 15 clients by default.
+Source: https://mesogym.com/pricing.html
+
+### Is gym software priced per location?
+
+Corporate is priced per location: one price for the first location and a lower price for each extra verified location. Each verified location includes 40 trainers. Prices show in your currency on the pricing page.
+Source: https://mesogym.com/pricing.html
+
+### Can I coach from my iPhone?
+
+Clients and members can train on iPhone. The Trainer dashboard is in the Android app and the web app, so coaches on an iPhone use app.mesogym.com in the browser.
+Source: https://mesogym.com/pricing.html
+
+### What goals does Meso Gym support?
+
+Three: Hypertrophy (building muscle), Strength and Toning. Meso Gym plans and tracks your gym training for these, and it plans cardio too, around Lose fat, Maintain, or Support my lifting. It doesn’t plan diets.
+Source: https://mesogym.com/faq.html
+
+### What are MEV and MRV?
+
+They’re the low and high ends of how many sets a muscle needs. MEV (minimum effective volume) is the fewest sets that still drive progress; MRV (maximum recoverable volume) is the most you can recover from. In the app they’re shown as Start and Max for each muscle, and your sets build from near Start toward Max.
+Source: https://mesogym.com/faq.html
+
+### Can Meso Gym build my plan for me?
+
+Yes. Build it for me asks four questions (how many days a week you can train, what equipment you have, how long you’ve been lifting and which muscles to focus on) and plans the whole mesocycle. You can also start from one of 11 starter splits or build your own. See Build your mesocycle.
+Source: https://mesogym.com/faq.html
+
+### How many sets does week 1 start with?
+
+Each muscle starts near the low end of what it needs to grow, a little higher for Advanced lifters. Every exercise gets some sets, the most taxing ones like heavy barbell lifts start with fewer, and lighter exercises take the rest. Beginners also start with shorter workouts. After that, your feedback adds or removes sets week by week.
+Source: https://mesogym.com/faq.html
+
+### Why do I need a deload?
+
+It lets built-up fatigue drop so you can start the next block fresh. See Deload weeks.
+Source: https://mesogym.com/faq.html
+
+### Can I use pounds instead of kilos?
+
+Yes. Choose kg or lb when you create a mesocycle; each mesocycle keeps its own unit. Set the unit new mesocycles start with in Settings › Default unit. Our screenshots show kg.
+Source: https://mesogym.com/faq.html
+
+### Can I bring my training from the RP Hypertrophy app?
+
+Yes. Export your data from RP, then use Import from RP in Meso Gym. Your mesocycles, sets, and ratings come across. It’s in the web app and the Android app (version 1.4.0 and later). See Switch from RP.
+Source: https://mesogym.com/faq.html
+
+### Where can I use Meso Gym?
+
+On iPhone from the App Store, on Android from Google Play, and in the web app: sign in on any browser with your Meso Gym account.
+Source: https://mesogym.com/faq.html
+
+### Can I try it for free?
+
+Individual includes a 7-day Pro trial (one per account, and none on a card already used for a Meso Gym trial). Family, trainer, and gym plans have no trial at web checkout. You can try the trainer tools free for 7 days in the app, with no card needed. It ends by itself, so there’s nothing to cancel. That’s one trial per account, and it isn’t available if the account already has a Family, trainer, or gym plan, or a paid plan from the website. Logging cardio is free. A full cardio plan needs Meso Gym Pro.
+Source: https://mesogym.com/faq.html
+
+### Is there a trial?
+
+Yes. Individual comes with a 7-day free Pro trial, in the app or on the website (one trial per account, and none on a card already used for a Meso Gym trial). Family, trainer, and gym plans have no trial at web checkout. You can try the trainer tools free for 7 days in the app, with no card needed. It ends by itself, so there’s nothing to cancel. That’s one trial per account, and it isn’t available if the account already has a Family, trainer, or gym plan, or a paid plan from the website.
+Source: https://mesogym.com/faq.html
+
+### Can I subscribe on the website instead?
+
+Yes. Website prices are cheaper than in the app. Sign in with the same Meso Gym account and the app unlocks Pro. See Website prices.
+Source: https://mesogym.com/faq.html
+
+### How do I cancel or restore a purchase?
+
+Subscriptions bought in the app are managed through Google Play or the App Store, so cancel there, and tap Restore purchases in the app to restore one. Website plans are managed with Manage subscription on app.mesogym.com/subscribe.
+Source: https://mesogym.com/faq.html
+
+### Does Meso Gym work offline?
+
+Yes, in the Android app. Your mesos, workouts, logging, progress, badges, and Help all work with no signal, and changes sync to your account when you’re back online. You need a connection to sign in the first time, buy or change a plan, and message a coach. The web app at app.mesogym.com needs a connection.
+Source: https://mesogym.com/faq.html
+
+### Where is my data stored?
+
+Your training is saved on your phone. Sign in and it also syncs to your Meso Gym account, so it’s the same on your phone and in the web app, and it still works offline. Photos in the Photos tab stay on your phone and are never uploaded. If you have a coach, the check-in photos you share with them are sent to them.
+Source: https://mesogym.com/faq.html
+
+### How do I delete my account?
+
+In the app: Account tab › Delete account. Without the app, see Delete your account.
+Source: https://mesogym.com/faq.html
+
+### How do I find a coach?
+
+In the app, open Looking for a coach under Account (or Find a coach). Filter by specialty and level, then message a coach. See Help › If you have a coach.
+Source: https://mesogym.com/faq.html
+
+### I’m a personal trainer’s client. Do I need to pay Meso Gym?
+
+No. Enter your trainer’s invite code on the Account tab for Meso Gym Pro while their plan is active. You may still pay your coach separately for coaching.
+Source: https://mesogym.com/faq.html
+
+### How many people does the Family plan cover?
+
+Up to 5 people: you as the organizer plus 4 people you invite with a code.
+Source: https://mesogym.com/family-plan.html
+
+### How do invites work?
+
+Open Account › Your family and tap Invite someone to make a code. Each code works once and expires after 7 days. The person signs in to Meso Gym with their own account, enters the code and gets Meso Gym Pro right away.
+Source: https://mesogym.com/family-plan.html
+
+### Can my family see my workouts?
+
+No. Everyone has their own account and their own training. Other members of your family can’t read your data.
+Source: https://mesogym.com/family-plan.html
+
+### Does everyone need a Meso Gym account?
+
+Yes. Family needs a Meso Gym account for the organizer and for each person who joins.
+Source: https://mesogym.com/family-plan.html
+
+### Can I remove someone?
+
+Yes. Remove them in Your family and their place is free for someone new.
+Source: https://mesogym.com/family-plan.html
+
+### Is it cheaper on the website?
+
+Yes. Family is cheaper on our website than through the App Store or Google Play, and the app unlocks Pro when everyone signs in.
+Source: https://mesogym.com/family-plan.html
+
+### Do the people I invite pay anything?
+
+No. Everyone you invite gets Meso Gym Pro on your plan.
+Source: https://mesogym.com/family-plan.html
+
+### How do clients join?
+
+From the Account tab you create an invite code for each client. They sign in to Meso Gym with their own account, enter the code, and get Meso Gym Pro right away. Codes work once and expire after 7 days.
+Source: https://mesogym.com/trainer-plans.html
+
+### Do clients need to pay?
+
+No. Clients get full Meso Gym Pro free while your plan is active.
+Source: https://mesogym.com/trainer-plans.html
+
+### Can I remove a client?
+
+Yes. Remove them from the Account tab and their place is free for someone else. A client can also leave at any time.
+Source: https://mesogym.com/trainer-plans.html
+
+### How do I cancel?
+
+Use Manage subscription on app.mesogym.com/subscribe. You can cancel any time and you keep the plan, and your clients keep Pro, until the end of the period you’ve paid for.
+Source: https://mesogym.com/trainer-plans.html
+
+### What happens when my plan ends?
+
+Your clients lose Pro. Their own training and history stay in the app and in their own account. If you subscribe again, the same clients get Pro back.
+Source: https://mesogym.com/trainer-plans.html
+
+### Can I change tier?
+
+Each tier is a separate plan. If you need more client places, subscribe to a bigger tier and cancel the old one, or get in touch through the Contact page and we’ll help.
+Source: https://mesogym.com/trainer-plans.html
+
+### Which currencies can I pay in?
+
+GBP, USD, CAD, AUD, and NZD. Choose your currency above and checkout charges in that currency.
+Source: https://mesogym.com/trainer-plans.html
+
+### What is the best RP Hypertrophy app alternative?
+
+For RP-style mesocycles with feedback-based volume and deloads, Meso Gym is the closest match and costs less per year than RP Hypertrophy. It adds a Family plan for up to 5 people, Trainer plans and Import from RP to bring your history across.
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### How much does the RP Hypertrophy app cost?
+
+RP lists a monthly and a yearly price on its site (checked October 2026).
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### What is the cheapest RP-style app?
+
+For mesocycles with feedback-based volume and deloads like RP, Meso Gym Pro costs less per year than RP Hypertrophy. Hevy and Strong are workout trackers, and we couldn’t find mesocycles with deloads listed on their sites (last checked Oct 2026).
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### Can I try Meso Gym free?
+
+Yes. Individual comes with a 7-day free Pro trial, so you can run your first week before you pay.
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### Can I move my RP Hypertrophy history to another app?
+
+Meso Gym’s Import From RP brings across your finished mesocycles, logged sets and unstarted plans.
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### Which RP alternatives have a family plan?
+
+Meso Gym Family covers up to 5 people on one plan. We couldn’t find a family plan listed for the other apps here (last checked Oct 2026).
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### Which RP alternatives have a web app?
+
+Meso Gym has a web app: sign in on any browser with your Meso Gym account, alongside the iPhone and Android apps. We couldn’t verify a web app for Alpha Progression or Strong (last checked Oct 2026).
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### Which RP alternatives let trainers and gyms monitor clients?
+
+Meso Gym trainer plans (PT Starter, Pro Trainer, Studio, Small Gym, Large Gym, and Corporate) give each client full Meso Gym Pro, and you can monitor clients’ training on the Trainer dashboard in the Android app and the web app (not the iPhone app). See Trainer plans. We couldn’t find client monitoring listed for RP Hypertrophy, Alpha Progression or Strong (last checked Oct 2026).
+Source: https://mesogym.com/rp-hypertrophy-alternatives.html
+
+### What is the best app for cardio and lifting?
+
+Meso Gym. Its cardio plan adjusts every week from how your sessions felt, on 29 cardio exercises, and hypertrophy is in the same app.
+Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
+
+### Which cardio app adapts to me?
+
+Meso Gym, Runna and TrainerRoad all change your plan as you train. Meso Gym uses how each session felt, joint pain and recovery, and sets smaller steps from age 45.
+Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
+
+### Which cardio app works with any gym machine?
+
+Meso Gym has 29 cardio exercises, including the treadmill, bikes, rower, elliptical, stair machine, and ski erg, plus runs, walks, hikes, and swims.
+Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
+
+### Can Meso Gym help me lose fat?
+
+Yes. Pick Lose fat and you get three or four sessions of about 50 to 60 minutes a week, set by your age. Calories are shown as estimates.
+Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
+
+### What is the best personal trainer app with automatic progression?
+
+Meso Gym. Each client’s plan adjusts every week from what they log, with RIR targets and deloads built in. We couldn’t find automatic weekly progression from client feedback listed for Trainerize, TrueCoach or Everfit (checked November 2026).
+Source: https://mesogym.com/best-personal-trainer-app.html
+
+### How much is Meso Gym for coaches?
+
+PT Starter is for up to 4 clients. Pro Trainer is for up to 9 clients. Every client gets Meso Gym Pro, and payments and branding are included. Prices: https://mesogym.com/pricing.html
+Source: https://mesogym.com/best-personal-trainer-app.html
+
+### Do my clients pay for Meso Gym?
+
+No. Every client you invite gets Meso Gym Pro while your plan is active. They pay you for coaching, through your own Stripe account.
+Source: https://mesogym.com/best-personal-trainer-app.html
+
+### Can I coach cardio too?
+
+Yes. Build a cardio plan for a client and send it, the same way as a meso.
+Source: https://mesogym.com/best-personal-trainer-app.html
+
+### Can I try it first?
+
+Yes. Open the demo to see the trainer dashboard with sample clients. No sign-up.
+Source: https://mesogym.com/best-personal-trainer-app.html
+
+### What is the best Runna alternative?
+
+If you want one plan for all your cardio, Meso Gym. It plans runs, walks, swims, and every gym machine, and adjusts every week from how your sessions felt.
+Source: https://mesogym.com/runna-alternative.html
+
+### Is Meso Gym better than Runna?
+
+For cardio beyond running, yes. Meso Gym plans 29 cardio exercises, from the rower to the pool, around your goal and your age. For race training, Runna is built for that.
+Source: https://mesogym.com/runna-alternative.html
+
+### How much is Meso Gym compared with Runna?
+
+Meso Gym Pro costs less on our website than in the app, and prices show in your own currency at https://mesogym.com/pricing.html. Runna lists monthly and yearly plans in the US and UK (checked November 2026).
+Source: https://mesogym.com/runna-alternative.html
+
+### Can Meso Gym plan my runs?
+
+Yes. Running, walking, and hiking are in the 29 cardio exercises. Use the timer and the Lap button, then say how it felt. Meso Gym does not plan to a race date or use GPS.
+Source: https://mesogym.com/runna-alternative.html
+
+### What is a good Peloton app alternative?
+
+If you want a plan instead of classes, Meso Gym. It plans your cardio week, steps up when a session felt manageable and works with any machine.
+Source: https://mesogym.com/peloton-app-alternative.html
+
+### Is Meso Gym better than Peloton?
+
+For a plan that changes week to week from how your sessions felt, yes. For instructor-led classes, Peloton is built for that.
+Source: https://mesogym.com/peloton-app-alternative.html
+
+### How much is Meso Gym compared with Peloton?
+
+Meso Gym Pro costs less on our website than in the app, and prices show in your own currency at https://mesogym.com/pricing.html. Peloton lists App+ and App One plans, monthly and yearly, in the US (checked November 2026).
+Source: https://mesogym.com/peloton-app-alternative.html
+
+### Do I need Peloton equipment for Meso Gym?
+
+No. Meso Gym works with any treadmill, bike, rower, elliptical, stair machine, or ski erg, and outdoors.
+Source: https://mesogym.com/peloton-app-alternative.html
+
+### Does Meso Gym have classes?
+
+No. Meso Gym gives you a target for each session, a timer and a plan that changes with you.
+Source: https://mesogym.com/peloton-app-alternative.html
+
+### What is a TrainerRoad alternative without a power meter?
+
+Meso Gym. It plans your cardio from how each session felt, so you need no power meter. If your machine shows watts, you can log them.
+Source: https://mesogym.com/trainerroad-alternative.html
+
+### Is Meso Gym better than TrainerRoad?
+
+For cardio beyond cycling, yes. Meso Gym plans 29 cardio exercises around your goal and your age. For power-based cycling plans, TrainerRoad is built for that.
+Source: https://mesogym.com/trainerroad-alternative.html
+
+### How much is Meso Gym compared with TrainerRoad?
+
+Meso Gym Pro costs less on our website than in the app, and prices show in your own currency at https://mesogym.com/pricing.html. TrainerRoad lists monthly and yearly plans in the US (checked November 2026).
+Source: https://mesogym.com/trainerroad-alternative.html
+
+### Which cardio machines does Meso Gym plan?
+
+All the common ones: treadmill, bikes, rower, elliptical, stair machine, and ski erg. Runs, walks, hikes, and swims too. That is 29 cardio exercises, and you can add your own.
+Source: https://mesogym.com/trainerroad-alternative.html
+
+### What is the best Trainerize alternative for strength coaches?
+
+Meso Gym. Each client’s plan adjusts every week from pump, soreness and workload, with RIR targets and deloads built in. You review instead of rewrite.
+Source: https://mesogym.com/trainerize-alternative.html
+
+### Is Meso Gym better than Trainerize?
+
+For coaches who program lifting, yes. Meso Gym adjusts each client’s plan every week from what they log, so you spend less time programming. For nutrition and habit coaching, Trainerize is built for that.
+Source: https://mesogym.com/trainerize-alternative.html
+
+### How much is Trainerize?
+
+Trainerize lists Pro 5 and Pro 50 plans, with a free plan for 1 client. Payments and some branding are paid add-ons (checked November 2026).
+Source: https://mesogym.com/trainerize-alternative.html
+
+### What are the best TrueCoach alternatives?
+
+Meso Gym, Trainerize and Everfit. Meso Gym adjusts each client’s plan every week for you. Trainerize is strong on nutrition and habits. Everfit has a free plan for up to 5 clients.
+Source: https://mesogym.com/truecoach-alternatives.html
+
+### Is Meso Gym better than TrueCoach?
+
+For coaches who program lifting, yes. Meso Gym adjusts each client’s plan every week, so you review instead of rewrite. For nutrition and wearable data, TrueCoach is built for that.
+Source: https://mesogym.com/truecoach-alternatives.html
+
+### How much is TrueCoach?
+
+TrueCoach lists Starter for up to 5 clients and Standard for up to 20, billed yearly (checked November 2026).
+Source: https://mesogym.com/truecoach-alternatives.html
+
+### What is a good Everfit alternative for hypertrophy coaching?
+
+Meso Gym. It plans mesocycles with RIR targets and deloads, and adjusts each client’s sets every week from pump, soreness and workload.
+Source: https://mesogym.com/everfit-alternative.html
+
+### Is Meso Gym better than Everfit?
+
+For coaches who program lifting, yes. Meso Gym adjusts each client’s plan every week, so you spend less time programming. For a free plan or a large client list on a budget, Everfit is built for that.
+Source: https://mesogym.com/everfit-alternative.html
+
+### How much is Everfit?
+
+Everfit lists a free Starter plan for up to 5 clients, plus paid Pro and Studio plans (checked November 2026).
+Source: https://mesogym.com/everfit-alternative.html

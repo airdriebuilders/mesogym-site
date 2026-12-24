@@ -1,5 +1,5 @@
 /* Meso Gym site: cyan accent from the Meso Gym logo (#4fc3f7 / #51C7FD); dark base matches the app theme "Meso Gym Blue" (gym-app src/theme/theme.ts, DEFAULT_THEME = 'mesoblue') */
-:root{--bg:#05070d;--card:#0c111d;--card2:#131a2a;--line:#22304d;--text:#f1f5ff;--muted:#9aa6c2;--accent:#4fc3f7;--accent2:#51c7fd;--accent-fill:#29b6f6;--accent-hi:#7dd6fb;--accent-lo:#0b97d4;--on-accent:#05070d;--accent-rgb:79,195,247;--bg-rgb:5,7,13;--card-rgb:12,17,29;--radius:14px;color-scheme:dark}
+:root{--bg:#05070d;--card:#0c111d;--card2:#131a2a;--line:#22304d;--text:#f1f5ff;--muted:#c4ccdd;--accent:#4fc3f7;--accent2:#51c7fd;--accent-fill:#29b6f6;--accent-hi:#7dd6fb;--accent-lo:#0b97d4;--on-accent:#05070d;--accent-rgb:79,195,247;--bg-rgb:5,7,13;--card-rgb:12,17,29;--radius:14px;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;min-height:100vh;display:flex;flex-direction:column}
 main{flex:1;width:100%}
@@ -73,7 +73,7 @@ figcaption{color:var(--muted);font-size:.92rem;margin-top:10px;max-width:300px;m
 .tile-thumb{padding:14px 14px 0;background:linear-gradient(180deg,rgba(var(--accent-rgb),.16),rgba(var(--accent-rgb),.03));border-bottom:1px solid rgba(var(--accent-rgb),.3)}
 .tile-thumb img{display:block;width:100%;height:auto;aspect-ratio:780/620;object-fit:contain}
 .tile-text{padding:16px 18px 18px}
-.tile:hover,.tile:focus-visible{transform:translateY(-3px);box-shadow:0 0 26px -6px rgba(var(--accent-rgb),.8)}
+@media (hover:hover){.tile:hover{transform:translateY(-3px);box-shadow:0 0 26px -6px rgba(var(--accent-rgb),.8)}}.tile:focus-visible{transform:translateY(-3px);box-shadow:0 0 26px -6px rgba(var(--accent-rgb),.8)}
 .tile h3{margin:0 0 4px;color:var(--accent);font-size:1.1rem}
 .tile p{margin:0;color:var(--text);opacity:.85;font-size:.92rem}
 .card{background:rgba(var(--card-rgb),.82);border:1px solid rgba(var(--accent-rgb),.26);border-radius:var(--radius);box-shadow:0 0 0 1px rgba(var(--accent-rgb),.05),0 0 18px -8px rgba(var(--accent-rgb),.45),0 1px 0 rgba(255,255,255,.04) inset;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:24px}
@@ -100,7 +100,7 @@ figcaption{color:var(--muted);font-size:.92rem;margin-top:10px;max-width:300px;m
 .muted{color:var(--muted)}
 .small{font-size:.88rem}
 footer nav a{color:var(--muted);text-decoration:none}
-footer nav a:hover{color:var(--accent)}
+@media (hover:hover){footer nav a:hover{color:var(--accent)}}
 footer nav{gap:14px 20px}
 @media (max-width:600px){.wrap{padding:28px 16px}.shots{grid-template-columns:minmax(0,300px)}}
 .currency{display:flex;gap:4px;justify-content:center;align-items:center;flex-wrap:nowrap;white-space:nowrap;margin-top:14px;max-width:100%;--pill-w:56px}
@@ -240,7 +240,7 @@ h2.center,.wrap > h2,.wrap > section:not([class]) > h2:first-child{margin-top:40
 .btn.disabled{background:var(--card2);color:var(--muted)}
 @media (hover:hover){.btn:not(.primary):not(.disabled):hover{border-color:rgba(var(--accent-rgb),.7);background:rgba(var(--accent-rgb),.1)}.btn:hover{transform:translateY(-1px)}.btn.disabled:hover{transform:none}}
 .btn:focus-visible,.tile:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-a:hover{color:var(--accent-hi)}
+@media (hover:hover){a:not(.btn):not(.lp-btn):not(.dev-btn):not(.dev-try):not(.dev-help):not(.wa-btn):not(.lp-path):hover{color:var(--accent-hi)}}
 /* Cards and prose */
 .card{padding:28px}
 .prose{line-height:1.65}
@@ -345,3 +345,16 @@ footer .social svg{width:21px;height:21px;display:block}
 a.goal{display:block;color:var(--text);text-decoration:none;min-height:44px}
 a.goal:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media (hover:hover){a.goal:hover{border-color:rgba(var(--accent-rgb),.6)}}
+
+/* Nov 26 2026 (t6190u/t6191u): link hover colour never applies to buttons, and only on devices that really hover, so tapping a button then going Back never leaves its text pale. Focus ring only for keyboard. */
+.btn:focus,.lp-btn:focus,.dev-btn:focus,.dev-try:focus,.dev-help:focus{outline:none}
+.btn:focus-visible,.lp-btn:focus-visible{outline:2px solid #29b6f6;outline-offset:2px}
+/* Nov 26 2026 (SEO audit): visible updated date and author line; bigger tap targets on article source links; pricing tabs list is presentational. */
+.dev-updated{margin:8px 0 0;font-size:.85rem;color:var(--muted,#9aa6bd)}
+.lp-sources li{margin:6px 0}
+.lp-sources a{display:inline-block;padding:6px 0;min-height:24px}
+@media (min-width:700px){.pp .lp-grid3.pp-grid4.ab-who5{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1040px){.pp .lp-grid3.pp-grid4.ab-who5{grid-template-columns:repeat(5,1fr)}}
+.dev-crumb a{display:inline-block;padding:3px 0;min-height:24px}
+.cmp tr[hidden],.hub tr[hidden],[data-comp-block][hidden],[data-comp-none][hidden]{display:none!important}
+.dev-pol .dev-lp-inner+.sec.prose{margin-top:44px}@media (max-width:600px){.dev-pol .dev-lp-inner+.sec.prose{margin-top:32px}}

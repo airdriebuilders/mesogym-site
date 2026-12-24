@@ -1,0 +1,246 @@
+/* Gymbot website widget. Same look as the in-app Gymbot. Dev preview only. */
+#gymbot-root{position:fixed;inset:0;z-index:400;pointer-events:none}
+#gymbot-root .gymbot-bubble,#gymbot-root .gymbot-backdrop{pointer-events:auto}
+.gymbot-bubble {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(var(--gymbot-bottom, 16px) + env(safe-area-inset-bottom, 0px));
+  z-index: 180;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.gymbot-bubble:focus-visible { outline: 2px solid #4fc3f7; outline-offset: 3px; }
+.gymbot-bubble .gymbot-icon { display: block; width: 56px; height: 56px; border-radius: 50%; }
+body.gymbot-open .gymbot-bubble,
+body.menu-open .gymbot-bubble { visibility: hidden; pointer-events: none; }
+
+.gymbot-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 210;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.gymbot-sheet {
+  width: 100%;
+  max-width: 520px;
+  height: min(86vh, 720px);
+  background: #05070d;
+  color: #eef2fb;
+  border-radius: 18px 18px 0 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.45);
+  font-family: Roboto, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+.gymbot-handle {
+  width: 40px;
+  height: 4px;
+  border-radius: 4px;
+  background: #2a334d;
+  margin: 8px auto 0;
+  flex: none;
+}
+.gymbot-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px 10px;
+  flex: none;
+  border-bottom: 1px solid #161e33;
+}
+.gymbot-head h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #eef2fb;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.gymbot-head .gymbot-icon { width: 28px; height: 28px; border-radius: 50%; flex: none; }
+.gymbot-new {
+  flex: none;
+  border: 0;
+  background: transparent;
+  color: #b3bdd1;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 4px;
+  min-height: 44px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.gymbot-close {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  color: #eef2fb;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.gymbot-dev {
+  flex: none;
+  margin: 0;
+  padding: 8px 16px;
+  background: #0d1a2b;
+  color: #4fc3f7;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  border-bottom: 1px solid #161e33;
+}
+.gymbot-body {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  -webkit-overflow-scrolling: touch;
+}
+.gymbot-greet { margin: 0; font-size: 1.05rem; font-weight: 700; color: #eef2fb; }
+.gymbot-intro { margin: 0; color: #b3bdd1; font-size: 0.9rem; line-height: 1.4; }
+.gymbot-suggestions { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+.gymbot-chip {
+  text-align: left;
+  border: 1px solid #26304a;
+  background: #18223c;
+  color: #eef2fb;
+  border-radius: 14px;
+  padding: 10px 12px;
+  min-height: 44px;
+  font: inherit;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.gymbot-msg { max-width: 86%; padding: 10px 12px; border-radius: 14px; font-size: 0.95rem; line-height: 1.4; }
+.gymbot-msg.user { align-self: flex-end; background: #2161e0; color: #fff; border-bottom-right-radius: 4px; }
+.gymbot-msg.bot { align-self: flex-start; background: #18223c; color: #eef2fb; border-bottom-left-radius: 4px; }
+.gymbot-msg p { margin: 0 0 8px; color: inherit; }
+.gymbot-msg p:last-of-type { margin-bottom: 0; }
+.gymbot-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.gymbot-links a {
+  color: #4fc3f7;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 0;
+  min-height: 32px;
+}
+.gymbot-cite { display: inline-block; margin-top: 6px; font-size: 0.72rem; font-weight: 600; color: #4fc3f7; }
+.gymbot-typing { align-self: flex-start; display: flex; gap: 4px; padding: 12px 14px; background: #18223c; border-radius: 14px; }
+.gymbot-typing span {
+  width: 6px; height: 6px; border-radius: 50%; background: #b3bdd1;
+  animation: gymbot-dot 1s ease-in-out infinite;
+}
+.gymbot-typing span:nth-child(2) { animation-delay: 0.15s; }
+.gymbot-typing span:nth-child(3) { animation-delay: 0.3s; }
+@keyframes gymbot-dot { 0%, 80%, 100% { opacity: 0.3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-2px); } }
+.gymbot-foot {
+  flex: none;
+  padding: 8px 16px 12px;
+  border-top: 1px solid #161e33;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+}
+.gymbot-disclaimer { margin: 0 0 8px; font-size: 0.72rem; color: #b3bdd1; line-height: 1.3; }
+.gymbot-compose { display: flex; gap: 8px; align-items: flex-end; }
+.gymbot-compose textarea {
+  flex: 1;
+  min-height: 44px;
+  max-height: 120px;
+  resize: none;
+  border-radius: 12px;
+  border: 1px solid #26304a;
+  background: #0c1322;
+  color: #eef2fb;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 0.95rem;
+}
+.gymbot-compose button[type="submit"] {
+  flex: none;
+  height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 12px;
+  background: #2161e0;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gymbot-compose button[type="submit"]:disabled { opacity: 0.45; cursor: default; }
+
+.gymbot-icon-wrap {
+  position: relative;
+  display: block;
+  width: 56px;
+  height: 56px;
+}
+.gymbot-icon-wrap .gymbot-icon { display: block; width: 56px; height: 56px; }
+.gymbot-idle {
+  transform-origin: 50% 62%;
+  animation: gymbot-bob 4.6s ease-in-out infinite;
+}
+@keyframes gymbot-bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  35% { transform: translateY(-1.5px) rotate(-1.1deg); }
+  68% { transform: translateY(0.8px) rotate(0.9deg); }
+}
+.gymbot-eyes {
+  position: absolute;
+  inset: 0;
+  width: 56px;
+  height: 56px;
+  pointer-events: none;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.gymbot-visor { fill: #161b28; }
+.gymbot-eye { fill: #6af6fd; transform-box: fill-box; transform-origin: center; }
+.gymbot-glance { transform-box: fill-box; transform-origin: center; }
+.gymbot-eyes.glance-left .gymbot-glance { transform: translate(-2.4px, 0); }
+.gymbot-eyes.glance-right .gymbot-glance { transform: translate(2.4px, 0); }
+.gymbot-eyes.glance-up .gymbot-glance { transform: translate(0, -1.5px); }
+.gymbot-eyes.blink .gymbot-eye { animation: gymbot-blink 160ms ease-in-out; }
+@keyframes gymbot-blink {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gymbot-idle { animation: none; }
+  .gymbot-eyes.blink .gymbot-eye { animation: none; }
+  .gymbot-eyes.glance-left .gymbot-glance,
+  .gymbot-eyes.glance-right .gymbot-glance,
+  .gymbot-eyes.glance-up .gymbot-glance { transform: none; }
+  .gymbot-typing span { animation: none; opacity: 0.7; }
+}
+@media (max-width: 700px) {
+  .gymbot-backdrop { align-items: stretch; }
+  .gymbot-sheet {
+    height: 100%;
+    max-height: none;
+    max-width: none;
+    border-radius: 0;
+  }
+  .gymbot-handle { display: none; }
+}
+@media print {
+  .gymbot-bubble, .gymbot-backdrop { display: none !important; }
+}

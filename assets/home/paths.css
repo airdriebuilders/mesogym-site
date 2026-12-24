@@ -1,0 +1,24 @@
+/* Nov 26 2026: audience paths (Build muscle / Build fitness), coach and gym strip, Coming soon pill. */
+.lp-paths{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px auto 0}
+.lp-path{display:flex;flex-direction:column;gap:6px;padding:16px 14px;border-radius:16px;border:1px solid rgba(41,182,246,.35);background:rgba(12,17,29,.7);color:inherit;text-decoration:none;min-height:44px}
+.lp-path:focus{outline:none}
+@media (hover:hover){.lp-path:hover{border-color:rgba(41,182,246,.7);background:rgba(41,182,246,.06)}}
+.lp-path:focus-visible{outline:2px solid rgba(41,182,246,.7);outline-offset:2px}
+.lp-path:active{border-color:rgba(41,182,246,.7);background:rgba(41,182,246,.06)}
+.lp-path h3{margin:0;font-size:1.15rem;line-height:1.25}
+.lp-path p{margin:0;font-size:.92rem;line-height:1.45;color:var(--muted,#a9b4cc)}
+.lp-path .lp-path-go{margin-top:auto;font-weight:700;color:#29b6f6;font-size:.92rem}
+.lp-path-ico{width:30px;height:30px;stroke:#29b6f6;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lp-soon{display:inline-block;vertical-align:middle;margin-left:6px;padding:2px 8px;border-radius:999px;background:rgba(255,193,7,.16);color:#ffd54f;border:1px solid rgba(255,193,7,.45);font:700 .72rem/1.4 system-ui,sans-serif;white-space:nowrap}
+.lp-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-radius:16px;border:1px solid var(--line,#22304d);background:rgba(12,17,29,.6)}
+.lp-strip h2{margin:0;font-size:1.2rem}
+.lp-strip p{margin:2px 0 0;color:var(--muted,#a9b4cc);font-size:.95rem}
+.lp-strip .lp-ctas{margin:0}
+.lp-note{border-left:3px solid #29b6f6;padding:8px 12px;background:rgba(41,182,246,.06);border-radius:0 10px 10px 0;font-size:.95rem}
+.lp-table{width:100%;border-collapse:collapse;font-size:.95rem;margin:10px 0}
+.lp-table th,.lp-table td{border-bottom:1px solid var(--line,#22304d);padding:8px 6px;text-align:left}
+.lp-sources{font-size:.9rem;color:var(--muted,#a9b4cc)}
+@media (max-width:420px){.lp-paths{gap:8px}.lp-path{padding:12px 10px}.lp-path h3{font-size:1.02rem}.lp-path p{font-size:.84rem}}
+
+/* keep phone pairs inside a 360px screen */
+@media (max-width:460px){.lp-pair{max-width:100%;overflow:hidden;padding-bottom:12px}}
