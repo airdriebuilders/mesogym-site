@@ -278,3 +278,24 @@ figure.lp-phone.lp-mob-only>figcaption{display:block;margin:10px 4px 2px;font-si
 .hb-showcase-ctas{justify-content:center;margin:var(--s5,24px) 0 0}
 .hb-gym .lp-grid3{margin-top:var(--s6,32px)}
 @media (min-width:980px){.lp-grid3.hb-grid4{grid-template-columns:repeat(4,1fr)}.lp-grid3.hb-grid5{grid-template-columns:repeat(6,1fr)}.hb-grid5>.lp-card{grid-column:span 2}.hb-grid5>.lp-card:nth-child(4){grid-column:2/span 2}}
+/* Dec 24 2026: Voiced site videos & colour-blind-safe mute/unmute skin */
+.mg-vid-wrap{position:relative;display:block;overflow:hidden;background:#05070d}
+.lp-video-frame .mg-vid-wrap{border-radius:18px}
+.mg-vid-wrap video{display:block;width:100%;height:auto;background:#05070d}
+.lp-browser .mg-vid-wrap video{aspect-ratio:16/9}
+.lp-video-frame .mg-vid-wrap video{aspect-ratio:9/16;object-fit:cover;border-radius:18px}
+.mg-vid-wide{max-width:980px;margin:var(--s5,24px) auto 0}
+.mg-vid-head{text-align:center;max-width:680px;margin:0 auto var(--s5,24px)}
+.mg-vid-head p{color:var(--muted,#9fb0c9)}
+.mg-vid-desk{display:none!important}
+.mg-vid-mob{display:block!important}
+@media (min-width:640px){
+  .mg-vid-desk{display:block!important}
+  .mg-vid-mob{display:none!important}
+}
+.mg-mute-btn{position:absolute;right:12px;bottom:12px;z-index:4;display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.36);background:rgba(7,11,20,.88);color:#fff;font:700 .84rem/1 inherit;letter-spacing:.01em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 14px rgba(0,0,0,.55);transition:background .15s ease,border-color .15s ease,color .15s ease,transform .12s ease}
+.mg-mute-btn:hover,.mg-mute-btn:focus-visible{border-color:#7dd3fc;background:rgba(12,20,36,.95);outline:2px solid #7dd3fc;outline-offset:2px}
+.mg-mute-btn:active{transform:scale(.97)}
+.mg-mute-btn[aria-pressed="true"]{background:#38bdf8;color:#050811;border-color:#bae6fd}
+.mg-mute-btn[aria-pressed="true"]:hover,.mg-mute-btn[aria-pressed="true"]:focus-visible{background:#7dd3fc;color:#050811;border-color:#fff}
+.mg-mute-btn svg{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

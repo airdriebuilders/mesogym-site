@@ -54,7 +54,7 @@
 .home-cur .home-cur-seg button{min-height:40px;height:40px;width:100%;border-radius:10px;border:1px solid var(--line,#22304d);background:var(--card2,#131a2a);color:var(--text,#f1f5ff);font:700 .8rem/1 system-ui,sans-serif;cursor:pointer}
 .home-cur .home-cur-seg button[aria-pressed="true"]{background:var(--sky,#29b6f6);border-color:var(--sky,#29b6f6);color:var(--navy,#0b1220)}
 </style>
-<link rel="stylesheet" href="/restyle.css?v=17">
+<link rel="stylesheet" href="/restyle.css?v=18">
 <script src="/carousel.js?v=8" defer></script>
 </head>
 <body>
@@ -226,7 +226,32 @@
   <p class="lp-small lp-center">Prices follow your browser language and region — change Currency above if needed. Individual includes a 7-day Pro trial.</p>
 </section>
 
-<!-- Whole-platform hero video slot: ready for upcoming platform video -->
+<!-- ══ Whole-platform video showcase ══ -->
+<section class="lp-wrap lp-sec" aria-labelledby="platform-vid-h">
+  <div class="mg-vid-head">
+    <p class="lp-kicker">See Meso Gym</p>
+    <h2 id="platform-vid-h">One platform for lifters, cardio, coaches and gyms</h2>
+    <p>Adaptive hypertrophy, cardio, family plans, online coaching and branded gym management in 48 seconds. Autoplays muted — tap Sound off for voiceover.</p>
+  </div>
+  <figure class="lp-browser mg-vid-wide mg-vid-desk">
+    <div class="lp-browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>mesogym.com</em></div>
+    <div class="mg-vid-wrap">
+      <video class="pp-lazyvid" muted loop playsinline preload="none" width="1280" height="720" poster="/assets/video/homepage-hero-poster.webp?v=1" aria-label="Meso Gym platform overview video with voiceover covering hypertrophy, cardio, family plans, coaches and gyms" data-testid="home-hero-video-desk">
+        <source data-src="/assets/video/homepage-hero-1280x720.webm?v=1" type="video/webm">
+        <source data-src="/assets/video/homepage-hero-1280x720.mp4?v=1" type="video/mp4">
+      </video>
+      <button type="button" class="mg-mute-btn" aria-pressed="false" aria-label="Unmute video" data-testid="video-mute-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg><span>Sound off</span></button>
+    </div>
+  </figure>
+  <figure class="lp-video-frame mg-vid-mob">
+    <div class="mg-vid-wrap">
+      <video class="pp-lazyvid" muted loop playsinline preload="none" width="1080" height="1920" poster="/assets/video/homepage-hero-portrait-poster.webp?v=1" aria-label="Meso Gym platform overview video with voiceover covering hypertrophy, cardio, family plans, coaches and gyms" data-testid="home-hero-video-mob">
+        <source data-src="/assets/video/homepage-hero-1080x1920.mp4?v=1" type="video/mp4">
+      </video>
+      <button type="button" class="mg-mute-btn" aria-pressed="false" aria-label="Unmute video" data-testid="video-mute-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg><span>Sound off</span></button>
+    </div>
+  </figure>
+</section>
 
 <!-- ══ Feature: Build ══ -->
 <section class="lp-wrap lp-feature" aria-labelledby="f-build-h">
@@ -355,8 +380,8 @@
     <p class="lp-sub">Meso Gym gives every member an adaptive training plan in your gym’s branding, and gives your trainers one place to manage their clients across one site or many.</p>
   </div>
   <figure class="lp-browser hb-gymvid"><div class="lp-browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>App.mesogym.com</em></div>
-  <video class="pp-lazyvid" muted loop playsinline preload="none" width="1280" height="720" poster="/assets/gym/gym-demo-loop-poster.webp?v=2" aria-label="Screen recording of the Meso Gym demo gym: the owner dashboard with Needs attention, the Team view with 4 trainers, the client list with a trainer for each client, and one client’s Progress tab" data-testid="home-gym-video">
-  <source data-src="/assets/gym/gym-demo-loop.webm?v=2" type="video/webm"><source data-src="/assets/gym/gym-demo-loop.mp4?v=2" type="video/mp4"></video></figure>
+  <div class="mg-vid-wrap"><video class="pp-lazyvid" muted loop playsinline preload="none" width="1280" height="720" poster="/assets/gym/gym-demo-loop-poster.webp?v=3" aria-label="Meso Gym demo gym walkthrough with voiceover: the owner dashboard with Needs attention, the Team view with 4 trainers, the client list and one client’s Progress tab" data-testid="home-gym-video">
+  <source data-src="/assets/gym/gym-demo-loop.webm?v=3" type="video/webm"><source data-src="/assets/gym/gym-demo-loop.mp4?v=3" type="video/mp4"></video><button type="button" class="mg-mute-btn" aria-pressed="false" aria-label="Unmute video" data-testid="video-mute-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg><span>Sound off</span></button></div></figure>
   <ul class="lp-grid3 hb-grid5">
     <li class="lp-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><h3>Branded member app</h3><p>Invites, emails and member pages carry your gym’s name and logo.</p></li>
     <li class="lp-card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 010 7M18 14.8c1.9.7 3 2.4 3.5 5.2"/></svg><h3>Trainer team view</h3><p>See every trainer and their clients in one view, with each client’s plan and progress.</p></li>
@@ -470,6 +495,6 @@
 <script src="/consent.js?v=2"></script>
 <script src="prices.js?v=9"></script>
 <script src="assets/home/home.js?v=1" defer></script>
-<script src="/assets/js/plans-polish.js?v=2" defer></script>
+<script src="/assets/js/plans-polish.js?v=3" defer></script>
 </body>
 </html>
