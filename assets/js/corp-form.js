@@ -27,7 +27,7 @@ f.addEventListener('submit',function(e){e.preventDefault();sendErr.hidden=true;
  fd.set('marketing_consent',f.elements.marketing_consent.checked?'Yes':'No');if(!v('members'))fd.set('members','Not given');
  fd.set('source',(f.elements.source.value||'')+' ('+location.pathname+')');
  if(v('phone')&&window.MesoPhone){var ph=MesoPhone.read(f.elements.phone);fd.set('phone',ph.display);fd.set('phone_e164',ph.e164);fd.set('phone_country',v('phone_country'));}
- if(!LIVE){sendErr.textContent='Preview site: this form is not sent from here. Email support@mesogym.com instead.';sendErr.hidden=false;return;}
+ if(!LIVE){sendErr.textContent='Preview site: this form is not sent from here. On mesogym.com, submit this form to reach us. You can also WhatsApp us on +44 7405 725097.';sendErr.hidden=false;return;}
  btn.disabled=true;btn.textContent='Sending…';
  var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){ctl&&ctl.abort()},15000);
  fetch(ENDPOINT,{method:'POST',headers:{Accept:'application/json'},body:fd,signal:ctl?ctl.signal:undefined})

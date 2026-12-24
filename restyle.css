@@ -270,3 +270,11 @@ figure.lp-phone.lp-mob-only>figcaption{display:block;margin:10px 4px 2px;font-si
 }
 /* Dec 19 2026: expand button always reads as its own control, even when a screenshot has its own
    icon in the top-right corner (e.g. History on hyp-workout-live-2): near-opaque dark disc + sky ring. */
+/* Dec 24 2026: homepage rebalance. 4-path audience router (2x2 from 600px, stacked below) and trainer/gym showcases. */
+.lp-paths{align-items:stretch}
+.lp-path{height:100%}
+@media (min-width:600px){.lp-paths{gap:16px}}
+.hb-gymvid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#05070d}
+.hb-showcase-ctas{justify-content:center;margin:var(--s5,24px) 0 0}
+.hb-gym .lp-grid3{margin-top:var(--s6,32px)}
+@media (min-width:980px){.lp-grid3.hb-grid4{grid-template-columns:repeat(4,1fr)}.lp-grid3.hb-grid5{grid-template-columns:repeat(6,1fr)}.hb-grid5>.lp-card{grid-column:span 2}.hb-grid5>.lp-card:nth-child(4){grid-column:2/span 2}}

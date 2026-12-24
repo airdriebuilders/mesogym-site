@@ -17,7 +17,7 @@ f.addEventListener('submit',function(e){e.preventDefault();ok.hidden=true;
  show(e2);if(e2.length)return;
  if(v('_honey')){ok.hidden=false;f.reset();return;}
  var body=new URLSearchParams({form_type:'contact',name:v('name'),email:v('email'),subject:v('subject'),message:v('message'),_honey:v('_honey'),source:'mesogym.com contact ('+location.pathname+')'});
- if(!LIVE){show(['Preview site: this form is not sent from here. Email support@mesogym.com instead.']);return;}
+ if(!LIVE){show(['Preview site: this form is not sent from here. On mesogym.com, submit the contact form to reach us. You can also WhatsApp us on +44 7405 725097.']);return;}
  btn.disabled=true;btn.textContent='Sending…';
  var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){ctl&&ctl.abort()},15000);
  fetch(ENDPOINT,{method:'POST',headers:{Accept:'application/json'},body:body,signal:ctl?ctl.signal:undefined}).then(function(r){return r.json().catch(function(){return {}}).then(function(b){return {r:r,b:b}})})
