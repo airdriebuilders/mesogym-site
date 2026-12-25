@@ -8,7 +8,7 @@
 .cf-field{min-width:0}
 .cf-form .cf-field label{margin:0 0 6px;font-size:.95rem}
 .cf-opt{font-weight:600;color:var(--muted,#b8c4d6);font-size:.85rem}
-.cf-form input[type="tel"]{display:block;width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid rgba(var(--accent-rgb,41,182,246),.3);background:rgba(5,7,13,.6);color:var(--text,#fff);font:inherit;font-size:1rem}
+.cf-form input[type="tel"]{display:block;width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid rgba(var(--accent-rgb,41,182,246),.6);background:rgba(5,7,13,.6);color:var(--text,#fff);font:inherit;font-size:1rem}
 .cf-form textarea{min-height:112px}
 .cf-form input[aria-invalid="true"],.cf-form select[aria-invalid="true"],.cf-form textarea[aria-invalid="true"]{border-color:#ff8a8a}
 .cf-form select:invalid,.cf-form select option[value=""]{color:#b8c4d6}
