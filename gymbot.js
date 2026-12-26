@@ -627,7 +627,8 @@
         faq.source = 'faq';
         faq.role = 'model';
         // Local answers for topics the hosted Gymbot does not know yet are shown directly.
-        if (faq.topic === 'nfc-plaque') {
+        // Adaptive Calories, and the updated cardio, what and RP answers, are shown locally until the hosted Gymbot knows Adaptive Calories.
+        if (faq.topic === 'nfc-plaque' || faq.topic === 'calories' || faq.topic === 'cardio' || faq.topic === 'what' || faq.topic === 'rp') {
           messages.push(faq);
           writeHistory(messages);
           busy = false;
