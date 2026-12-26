@@ -16,10 +16,11 @@
   var DISCLAIMER = 'Gymbot can be wrong. Prices follow your browser currency.';
   var INPUT_MAX = 800;
   var ADVICE = "I can't advise on that. Sharp, swollen, numb, or lingering pain is worth getting checked by a professional. I can still help with how Meso Gym works, its plans or its prices.";
-  var FALLBACK = "I can help with what Meso Gym is, hypertrophy and cardio, prices and plans, getting the app, working offline, or how it compares with RP. Or see the FAQ.";
+  var FALLBACK = "I can help with what Meso Gym is, Adaptive Hypertrophy, Adaptive Cardio and Adaptive Calories, prices and plans, getting the app, working offline, or how it compares with RP. Or see the FAQ.";
   var SUGGESTIONS = [
     'What is Meso Gym?',
     'How does the cardio app work?',
+    'How does Adaptive Calories work?',
     'What does it cost?',
     'How do I get the app?',
     'How does it compare with RP?'
@@ -64,15 +65,22 @@
   function answerWhat() {
     return {
       topic: 'what',
-      text: 'Meso Gym is a hypertrophy and cardio training app for Android, web and iPhone. The Android app is on Google Play, and the web app is at app.mesogym.com (it works in Safari on iPhone). The iPhone app is on the App Store.\n\nIt plans your training, gives every session a clear target, then uses how it went to set next week. Start with muscle, add cardio. You always see what changed and why. You can try a 7-day Pro trial on the Individual plan, or try the demo first.',
+      text: 'Meso Gym is an Adaptive Hypertrophy, Adaptive Cardio and Adaptive Calories app for Android, web and iPhone. The Android app is on Google Play, and the web app is at app.mesogym.com (it works in Safari on iPhone). The iPhone app is on the App Store.\n\nIt plans your training, gives every session a clear target, then uses how it went to set next week. Start with muscle, add cardio and track your food with Adaptive Calories. You always see what changed and why. You can try a 7-day Pro trial on the Individual plan, or try the demo first.',
       links: [{ href: '/', label: 'Home' }, { href: '/try-demo.html', label: 'Try the demo' }, { href: '/download.html', label: 'Download' }]
     };
   }
   function answerCardio() {
     return {
       topic: 'cardio',
-      text: 'Meso Gym cardio is a full adaptive cardio app for anyone, in the same app as hypertrophy training. Tell Meso Gym your goal and how much time you have. It plans your cardio week, steps it up when a session felt manageable, and gives you an easier week after a few harder ones.\n\nGoals are Lose fat, Support my lifting, or Maintain. Your age is also used when the week is planned. It is not only for people who lift.',
+      text: 'Meso Gym cardio is a full adaptive cardio app for anyone, in the same app as hypertrophy training. Tell Meso Gym your goal and how much time you have. It plans your cardio week, steps it up when a workout felt manageable, and gives you a deload week after a few harder ones.\n\nGoals are Lose fat, Support my lifting, Endurance, General fitness or Speed. Your age is also used when the week is planned. It is not only for people who lift.',
       links: [{ href: '/cardio.html', label: 'Cardio' }, { href: '/cardio-plans.html', label: 'Cardio plans' }]
+    };
+  }
+  function answerCalories() {
+    return {
+      topic: 'calories',
+      text: 'Adaptive Calories is a simple food log in the same Meso Gym app as Adaptive Hypertrophy and Adaptive Cardio. Log a meal by AI photo, text or voice, scan a barcode (looked up with Open Food Facts) or tap Copy yesterday to log all of yesterday\u2019s meals again in one tap. Every estimate opens a review screen, so you can fix anything before you save it.\n\nDaily micros cover fiber and fruit and veg, plus a weekly note on how many different plants you logged, building toward 15 or more in a week.\n\nWeigh in regularly. Once you have at least 2 weigh-ins at least 5 days apart, your weekly Auto-adapt check-in suggests small daily calorie nudges from your weigh-ins and logged days, and shows you why. Nothing changes until you tap Apply, so you choose whether to use it.\n\nYour trainer can see a Calories overview with your daily average calories, protein target days and bodyweight trend. Meal photos stay on your device unless you turn on 14-day trainer meal photo sharing, which is off by default and can be stopped anytime.\n\nAdaptive Calories is built for general wellness and training support. It is not medical advice and does not give set meal plans.',
+      links: [{ href: '/calories.html', label: 'Adaptive Calories' }, { href: '/help/#calories', label: 'Adaptive Calories help' }]
     };
   }
   function answerHypertrophy() {
@@ -111,7 +119,7 @@
   }
   function answerRp(snap) {
     var lines = [
-      'Meso Gym is a separate hypertrophy and cardio training app with mesocycles, RIR targets, deloads, and weekly pump, soreness and workload feedback. It is not affiliated with, endorsed by or connected to Renaissance Periodization or the RP Hypertrophy app.',
+      'Meso Gym is a separate Adaptive Hypertrophy, Adaptive Cardio and Adaptive Calories app with mesocycles, RIR targets, deloads, and weekly pump, soreness and workload feedback. It is not affiliated with, endorsed by or connected to Renaissance Periodization or the RP Hypertrophy app.',
       'You can bring RP training across: export your data from the RP Hypertrophy app, then use Settings › Backup › Import from RP in Meso Gym. Finished mesocycles come across with their logged sets, and unstarted plans become templates. Import is in the web app and the Android app now (version 1.4.0 and later), and in the iPhone app.'
     ];
     if (snap && snap.website) {
@@ -124,7 +132,7 @@
       }
       lines.push(bit);
     }
-    lines.push('Meso Gym also includes a full adaptive cardio app, a Family plan, and trainer and gym plans. RP is a hypertrophy app.');
+    lines.push('Meso Gym also includes Adaptive Cardio, Adaptive Calories, a Family plan, and trainer and gym plans. RP is a hypertrophy app.');
     return {
       topic: 'rp',
       text: lines.join('\n\n'),
@@ -238,6 +246,7 @@
     var scores = {
       what: score(t, [/\bwhat is meso gym\b/, /\bwhat's meso gym\b/, /\bwhats meso gym\b/, /\bwho is meso gym\b/, /\btell me about\b/, /\bwhat (?:is|does) (?:this|the) app\b/, /\babout meso gym\b/, 'what is it', 'what do you do']),
       cardio: score(t, [/\bcardio\b/, /\brunning\b/, /\browing\b/, /\bcycling\b/, /\bzone 2\b/, /\blose fat\b/, /\bmaintain\b/, 'support my lifting', /\bfitness app\b/]),
+      calories: score(t, [/\badaptive calories\b/, /\bcalories?\b/, /\bmacros?\b/, /\bfood log/, /\blog(?:ging)? (?:a |my |your )?meals?\b/, /\bmeals?\b/, /\bmeal photos?\b/, /\bbarcode/, 'open food facts', /\bweigh[- ]?ins?\b/, /\bauto[- ]?adapt\b/, /\bprotein\b/, /\bcarbs?\b/, /\bfiber\b/, /\bfibre\b/, 'fruit and veg', /\bplants?\b/, 'copy yesterday', /\bnutrition\b/, /\bfood\b/, /\bweekly check[- ]?in\b/]),
       hypertrophy: score(t, [/\bhypertrophy\b/, /\bmesocycle\b/, /\bmeso\b/, /\blifting\b/, /\bmuscle\b/, /\brir\b/, /\bdeload\b/, /\bmev\b/, /\bmrv\b/, 'build it for me', /\bstarter splits?\b/, /\bstrength\b/, /\btoning\b/]),
       pricing: score(t, [/\bprice/, /\bpricing\b/, /\bcost\b/, /\bhow much\b/, /\bsubscription\b/, /\bsubscribe\b/, /\bcheaper\b/, /\bcurrency\b/, /\bbilling\b/, /\bpay\b/, /\bpaid\b/]),
       plans: score(t, [/\bplans?\b/, /\bindividual\b/, /\bfamily\b/, /\bpt starter\b/, /\bpro trainer\b/, /\bstudio\b/, /\bsmall gym\b/, /\blarge gym\b/, /\bcorporate\b/, /\btrainer\b/, /\bcoaches?\b/, /\bgyms?\b/]),
@@ -257,7 +266,7 @@
       if (!has(t, /\boffline\b|no signal|no wifi|no wi-fi|without internet|works without/)) scores.offline = has(t, /work(?:s)? offline|offline/) ? scores.offline : 0;
     }
 
-    var order = ['advice', 'rp', 'offline', 'cancel', 'units', 'coach-client', 'trial', 'pricing', 'plans', 'get', 'cardio', 'hypertrophy', 'what', 'contact'];
+    var order = ['advice', 'rp', 'offline', 'cancel', 'units', 'coach-client', 'trial', 'pricing', 'plans', 'get', 'cardio', 'calories', 'hypertrophy', 'what', 'contact'];
     var best = '', bestN = 0;
     Object.keys(scores).forEach(function (k) {
       if (scores[k] > bestN) { bestN = scores[k]; best = k; }
@@ -272,6 +281,7 @@
     if (best === 'pricing' || best === 'plans') return answerPrices(snap, t);
     if (best === 'what') return answerWhat();
     if (best === 'cardio') return answerCardio();
+    if (best === 'calories') return answerCalories();
     if (best === 'hypertrophy') return answerHypertrophy();
     if (best === 'offline') return answerOffline();
     if (best === 'get') return answerGet();
