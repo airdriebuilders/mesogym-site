@@ -12,7 +12,7 @@
     v.load();
   }
   function play(v){
-    if(!isVisible(v))return;
+    if(!isVisible(v)||v._mgUserPaused)return;
     load(v);
     var p=v.play();
     if(p&&p.catch)p.catch(function(){});
@@ -63,6 +63,7 @@
       ev.stopPropagation();
       load(v);
       if(v.muted){
+        v._mgUserPaused=false;
         muteAllExcept(v);
         v.muted=false;
         v.volume=1;
@@ -90,6 +91,55 @@
         }
       });
     },{rootMargin:'200px 0px'}).observe(v);
+  });
+
+  vids.forEach(function(v){
+    if(!v.classList.contains('mg-walk-video'))return;
+    var wrap=v.closest('.mg-vid-wrap');
+    var toggle=wrap.querySelector('.mg-walk-play');
+    var seek=wrap.querySelector('.mg-walk-seek');
+    var time=wrap.querySelector('.mg-walk-time');
+    function fmt(n){
+      n=Math.max(0,Math.floor(n||0));
+      return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
+    }
+    function syncPlay(){
+      var playing=!v.paused&&!v.ended;
+      toggle.textContent=playing?'Pause':'Play';
+      toggle.setAttribute('aria-label',playing?'Pause video':'Play video');
+    }
+    function syncTime(){
+      var d=isFinite(v.duration)&&v.duration>0?v.duration:187;
+      seek.max=String(Math.floor(d));
+      seek.value=String(Math.floor(v.currentTime||0));
+      var label=fmt(v.currentTime)+' / '+fmt(d);
+      time.textContent=label;
+      seek.setAttribute('aria-valuetext',fmt(v.currentTime)+' of '+fmt(d));
+    }
+    toggle.addEventListener('click',function(){
+      if(!v.paused&&!v.ended){
+        v._mgUserPaused=true;
+        v.pause();
+      }else{
+        v._mgUserPaused=false;
+        play(v);
+      }
+      syncPlay();
+    });
+    seek.addEventListener('input',function(){
+      var target=Number(seek.value);
+      load(v);
+      if(v.readyState>=1){v.currentTime=target;syncTime();}
+      else{v.addEventListener('loadedmetadata',function(){v.currentTime=target;syncTime();},{once:true});}
+    });
+    ['play','playing','pause','ended'].forEach(function(ev){v.addEventListener(ev,syncPlay)});
+    ['timeupdate','loadedmetadata','durationchange','seeked'].forEach(function(ev){v.addEventListener(ev,syncTime)});
+    v.addEventListener('volumechange',function(){
+      if(!v.muted)muteAllExcept(v);
+      syncBtn(v,v._mgMuteBtn);
+    });
+    syncPlay();
+    syncTime();
   });
 
   if(window.matchMedia&&vids.length){

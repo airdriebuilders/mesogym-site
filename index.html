@@ -54,7 +54,7 @@
 .home-cur .home-cur-seg button{min-height:40px;height:40px;width:100%;border-radius:10px;border:1px solid var(--line,#22304d);background:var(--card2,#131a2a);color:var(--text,#f1f5ff);font:700 .8rem/1 system-ui,sans-serif;cursor:pointer}
 .home-cur .home-cur-seg button[aria-pressed="true"]{background:var(--sky,#29b6f6);border-color:var(--sky,#29b6f6);color:var(--navy,#0b1220)}
 </style>
-<link rel="stylesheet" href="/restyle.css?v=19">
+<link rel="stylesheet" href="/restyle.css?v=20">
 <script src="/carousel.js?v=8" defer></script>
 <style>.cal-home-card{background:linear-gradient(180deg,#0f172a 0%,#090e1c 100%);border:1px solid rgba(56,189,248,.28);border-radius:20px;padding:1.15rem;color:#f1f5f9;box-shadow:0 18px 42px rgba(0,0,0,.45);max-width:360px;width:100%;margin:0 auto}.cal-home-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.75rem}.cal-home-tabs{display:inline-flex;gap:.2rem;background:rgba(255,255,255,.06);border-radius:999px;padding:.2rem}.cal-home-tab{font-size:.7rem;font-weight:600;padding:.22rem .55rem;border-radius:999px;color:#94a3b8}.cal-home-tab.is-on{background:#38bdf8;color:#05070d}.cal-home-badge{font-size:.7rem;font-weight:600;padding:.2rem .5rem;border-radius:999px;background:rgba(56,189,248,.14);color:#7dd3fc;border:1px solid rgba(56,189,248,.3)}.cal-home-big{font-size:1.45rem;font-weight:800;margin:0 0 .65rem;color:#f8fafc}.cal-home-big span{font-size:.85rem;font-weight:500;color:#94a3b8}.cal-home-pills{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}.cal-home-pill{font-size:.76rem;font-weight:600;padding:.38rem .65rem;border-radius:9px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f1f5f9}.cal-home-pill.is-sky{background:rgba(56,189,248,.15);border-color:rgba(56,189,248,.4);color:#e0f2fe}.cal-home-note{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:11px;padding:.65rem .75rem;font-size:.82rem;color:#cbd5e1;line-height:1.45}.cal-home-note strong{color:#f8fafc}</style>
 </head>
@@ -340,6 +340,37 @@
   <figure class="lp-phone mgf-off"><img src="/assets/shots/hyp-progress-volume.webp" srcset="/assets/shots/hyp-progress-volume-400.webp 400w, /assets/shots/hyp-progress-volume.webp 780w" sizes="(max-width: 460px) 64vw, 294px" width="780" height="1688" loading="lazy" decoding="async" alt="Progress: weekly sets per muscle against your volume landmarks"></figure><figure class="lp-phone mgf-off"><img src="/assets/shots/hyp-progress-power.webp" srcset="/assets/shots/hyp-progress-power-400.webp 400w, /assets/shots/hyp-progress-power.webp 780w" sizes="(max-width: 460px) 64vw, 294px" width="780" height="1688" loading="lazy" decoding="async" alt="Progress: Power Level and the points to your next level"></figure></div>
 </section>
 
+<!-- Full Adaptive Hypertrophy walkthrough -->
+<section class="lp-wrap lp-sec mg-walk" id="full-walkthrough" aria-labelledby="full-walkthrough-h">
+  <div class="mg-walk-copy">
+    <p class="lp-kicker">Adaptive Hypertrophy</p>
+    <h2 id="full-walkthrough-h">Watch the <span class="mg-walk-nowrap">3-minute</span> walkthrough</h2>
+    <p>See the Meso Gym app in action, from building your first mesocycle to tracking your progress.</p>
+    <ul class="lp-list">
+      <li><strong>Plan your block.</strong> Start with a template or build your own mesocycle.</li>
+      <li><strong>Log every workout.</strong> Record your sets, swap exercises and use the rest timer.</li>
+      <li><strong>See your plan adapt.</strong> Follow weekly progression, your deload week and your progress.</li>
+    </ul>
+    <div class="mg-walk-ctas"><a class="lp-btn lp-btn-sky" href="/try-demo.html" data-testid="home-full-walkthrough-demo">Try the demo</a><a class="lp-link" href="/hypertrophy-app.html">Explore Adaptive Hypertrophy <span aria-hidden="true">→</span></a></div>
+    <p class="lp-small">3:07 with voiceover. Plays muted automatically. Tap Sound off to hear the narration.</p>
+  </div>
+  <figure class="mg-walk-phone">
+    <div class="mg-vid-wrap mg-walk-wrap">
+      <video class="pp-lazyvid mg-walk-video" muted loop playsinline preload="metadata" width="1080" height="1920" poster="/assets/video/hypertrophy-walkthrough-vertical-poster.jpg?v=1" title="Meso Gym full Adaptive Hypertrophy walkthrough" aria-label="Meso Gym Adaptive Hypertrophy app walkthrough with voiceover: plan a mesocycle, log workouts and track progress" data-testid="hypertrophy-full-video"><source data-src="/assets/video/hypertrophy-walkthrough-vertical.mp4?v=1" type="video/mp4"></video>
+      <div class="mg-walk-controls">
+        <div class="mg-walk-progress">
+          <input class="mg-walk-seek" type="range" min="0" max="187" step="1" value="0" aria-label="Seek through the walkthrough" aria-valuetext="0:00 of 3:07">
+          <span class="mg-walk-time" aria-hidden="true">0:00 / 3:07</span>
+        </div>
+        <div class="mg-walk-buttons">
+          <button type="button" class="mg-walk-play" aria-label="Play video" data-testid="hypertrophy-full-play">Play</button>
+          <button type="button" class="mg-mute-btn" aria-pressed="false" aria-label="Unmute video" data-testid="hypertrophy-full-mute"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg><span>Sound off</span></button>
+        </div>
+      </div>
+    </div>
+  </figure>
+</section>
+
 <!-- ══ Cardio ══ -->
 <section class="lp-wrap lp-feature" aria-labelledby="f-cardio-h">
   <div class="lp-feature-copy">
@@ -535,6 +566,6 @@
 <script src="/consent.js?v=3"></script>
 <script src="prices.js?v=9"></script>
 <script src="assets/home/home.js?v=1" defer></script>
-<script src="/assets/js/plans-polish.js?v=3" defer></script>
+<script src="/assets/js/plans-polish.js?v=4" defer></script>
 </body>
 </html>
