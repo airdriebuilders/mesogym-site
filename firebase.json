@@ -12,6 +12,11 @@
     ],
     "redirects": [
       {
+        "source": "/rp-hypertrophy-alternatives.html",
+        "destination": "/rp-hypertrophy-alternative.html",
+        "type": 301
+      },
+      {
         "source": "/help/index.html",
         "destination": "/help/",
         "type": 301
