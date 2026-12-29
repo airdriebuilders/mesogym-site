@@ -23,8 +23,8 @@
 ## Cardio
 
 - Pick a goal: Lose fat, Support my lifting, or Maintain. Meso Gym plans your cardio week (days and minutes) around the goal and your age.
-- Lose fat is a fuller week with one harder day until age 60. Maintain is about three sessions of about 50 minutes. Support my lifting is one or two short, easy sessions of about 10 to 20 minutes after lifting, on a bike, rower, elliptical, or swim, placed on a lifting day without leg work where possible.
-- It steps up only when a session felt manageable, and adds an easier week after a few harder ones. From age 45 increases are about three quarters, and from 60 about half.
+- Lose fat is a fuller week with one harder day until age 60. Maintain is about three workouts of about 50 minutes. Support my lifting is one or two short, easy workouts of about 10 to 20 minutes after lifting, on a bike, rower, elliptical, or swim, placed on a lifting day without leg work where possible.
+- It steps up only when a workout felt manageable, and adds an easier week after a few harder ones. From age 45 increases are about three quarters, and from 60 about half.
 - A cardio timer for gym machines, runs, walks, hikes, rides, and swims. Calorie numbers are rough estimates.
 - Cardio has its own plan, progress, history, and help, in the same app as hypertrophy.
 
@@ -108,8 +108,8 @@ Calories shown are rough estimates.
 - [Lose fat with cardio](https://mesogym.com/help/lose-fat-with-cardio.html)
 - [Maintain with cardio](https://mesogym.com/help/maintain-with-cardio.html)
 - [Support my lifting with cardio](https://mesogym.com/help/build-muscle-and-cardio.html)
-- [Longer sessions](https://mesogym.com/help/longer-cardio-sessions.html)
-- [Faster sessions](https://mesogym.com/help/faster-cardio-sessions.html)
+- [Longer workouts](https://mesogym.com/help/longer-cardio-sessions.html)
+- [Faster workouts](https://mesogym.com/help/faster-cardio-sessions.html)
 - [Cardio before breakfast?](https://mesogym.com/help/cardio-before-breakfast.html)
 - [Food, drink, and recovery](https://mesogym.com/help/food-drink-and-recovery.html)
 - [Cardio before or after hypertrophy?](https://mesogym.com/help/cardio-before-or-after-lifting.html)
@@ -226,7 +226,7 @@ Source: https://mesogym.com/
 
 ### Does Meso Gym do cardio?
 
-Yes. It plans your cardio week around a goal (Lose fat, Support my lifting or Maintain) and your age, and steps up when a session felt manageable.
+Yes. It plans your cardio week around a goal (Lose fat, Support my lifting or Maintain) and your age, and steps up when a workout felt manageable.
 Source: https://mesogym.com/
 
 ### Is there a free trial?
@@ -271,7 +271,7 @@ Source: https://mesogym.com/hypertrophy-app.html
 
 ### Can I add cardio to a muscle-building plan?
 
-Yes. Pick Support my lifting as your cardio goal and you get one or two short, easy sessions after lifting, so cardio supports your training instead of competing with it. See cardio.
+Yes. Pick Support my lifting as your cardio goal and you get one or two short, easy workouts after lifting, so cardio supports your training instead of competing with it. See cardio.
 Source: https://mesogym.com/hypertrophy-app.html
 
 ### Is cardio in Meso Gym?
@@ -284,9 +284,9 @@ Source: https://mesogym.com/cardio.html
 Pick a goal (Lose fat, Support my lifting or Maintain), how used to cardio you are, how many days you can do and where you train. Build it for me suggests a week you can actually do, and you can change any day before you save it.
 Source: https://mesogym.com/cardio.html
 
-### How many cardio sessions will I do?
+### How many cardio workouts will I do?
 
-It depends on your goal and age. Lose fat is three or four sessions of about 50 to 60 minutes. Maintain is three sessions of about 50 minutes. Support my lifting is one or two short, easy sessions of about 10 to 20 minutes after lifting.
+It depends on your goal and age. Lose fat is three or four workouts of about 50 to 60 minutes. Maintain is three workouts of about 50 minutes. Support my lifting is one or two short, easy workouts of about 10 to 20 minutes after lifting.
 Source: https://mesogym.com/cardio.html
 
 ### Does cardio get harder over time?
@@ -411,7 +411,7 @@ Source: https://mesogym.com/pricing.html
 
 ### Which plan do I need as a personal trainer?
 
-PT Starter covers you plus up to 4 clients and Pro Trainer covers you plus 9. If you work with other trainers, Studio adds up to 3 more trainers with their own logins and up to 20 members. Need more than 3 trainers? Small Gym includes 10.
+PT Starter covers you plus up to 4 clients and Pro Trainer covers you plus 9. If you work with other trainers, Studio adds up to 3 more trainers with their own logins and up to 19 clients. Need more than 3 trainers? Small Gym includes 10.
 Source: https://mesogym.com/pricing.html
 
 ### Which plan do I need for my gym?
@@ -421,7 +421,7 @@ Source: https://mesogym.com/pricing.html
 
 ### How many trainers does each gym plan include?
 
-Studio includes up to 3 trainers and up to 20 members. Small Gym includes 10 trainers and up to 100 members. Large Gym includes 20 trainers for one location with over 100 members. Corporate includes 40 trainers at each verified location.
+Studio includes up to 3 trainers and up to 19 clients. Small Gym includes 10 trainers and up to 100 members. Large Gym includes 20 trainers for one location with over 100 members. Corporate includes 40 trainers at each verified location.
 Source: https://mesogym.com/pricing.html
 
 ### What is the branded NFC gym-floor plaque?
@@ -431,7 +431,7 @@ Source: https://mesogym.com/faq.html
 
 ### What is the difference between the gym plans?
 
-Studio is for a small team: up to 3 trainers and up to 20 members. Small Gym is for up to 100 members and 10 trainers, and adds the owner dashboard and the Manager role. Large Gym is for one location with over 100 members and 20 trainers, and adds trainer and client stats, QR check-in and retention reporting. Corporate is for a group with several locations, with 40 trainers at each verified location and views across every location.
+Studio is for a small team: up to 3 trainers and up to 19 clients. Small Gym is for up to 100 members and 10 trainers, and adds the owner dashboard and the Manager role. Large Gym is for one location with over 100 members and 20 trainers, and adds trainer and client stats, QR check-in and retention reporting. Corporate is for a group with several locations, with 40 trainers at each verified location and views across every location.
 Source: https://mesogym.com/pricing.html
 
 ### Can I add extra trainer places to my gym plan?
@@ -656,12 +656,12 @@ Source: https://mesogym.com/rp-hypertrophy-alternative.html
 
 ### What is the best app for cardio and lifting?
 
-Meso Gym. Its cardio plan adjusts every week from how your sessions felt, on 29 cardio exercises, and hypertrophy is in the same app.
+Meso Gym. Its cardio plan adjusts every week from how your workouts felt, on 29 cardio exercises, and hypertrophy is in the same app.
 Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
 
 ### Which cardio app adapts to me?
 
-Meso Gym, Runna and TrainerRoad all change your plan as you train. Meso Gym uses how each session felt, joint pain and recovery, and sets smaller steps from age 45.
+Meso Gym, Runna and TrainerRoad all change your plan as you train. Meso Gym uses how each workout felt, joint pain and recovery, and sets smaller steps from age 45.
 Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
 
 ### Which cardio app works with any gym machine?
@@ -671,7 +671,7 @@ Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
 
 ### Can Meso Gym help me lose fat?
 
-Yes. Pick Lose fat and you get three or four sessions of about 50 to 60 minutes a week, set by your age. Calories are shown as estimates.
+Yes. Pick Lose fat and you get three or four workouts of about 50 to 60 minutes a week, set by your age. Calories are shown as estimates.
 Source: https://mesogym.com/best-app-for-cardio-and-lifting.html
 
 ### What is the best personal trainer app with automatic progression?
@@ -701,7 +701,7 @@ Source: https://mesogym.com/best-personal-trainer-app.html
 
 ### What is the best Runna alternative?
 
-If you want one plan for all your cardio, Meso Gym. It plans runs, walks, swims, and every gym machine, and adjusts every week from how your sessions felt.
+If you want one plan for all your cardio, Meso Gym. It plans runs, walks, swims, and every gym machine, and adjusts every week from how your workouts felt.
 Source: https://mesogym.com/runna-alternative.html
 
 ### Is Meso Gym better than Runna?
@@ -721,12 +721,12 @@ Source: https://mesogym.com/runna-alternative.html
 
 ### What is a good Peloton app alternative?
 
-If you want a plan instead of classes, Meso Gym. It plans your cardio week, steps up when a session felt manageable and works with any machine.
+If you want a plan instead of classes, Meso Gym. It plans your cardio week, steps up when a workout felt manageable and works with any machine.
 Source: https://mesogym.com/peloton-app-alternative.html
 
 ### Is Meso Gym better than Peloton?
 
-For a plan that changes week to week from how your sessions felt, yes. For instructor-led classes, Peloton is built for that.
+For a plan that changes week to week from how your workouts felt, yes. For instructor-led classes, Peloton is built for that.
 Source: https://mesogym.com/peloton-app-alternative.html
 
 ### How much is Meso Gym compared with Peloton?
@@ -741,12 +741,12 @@ Source: https://mesogym.com/peloton-app-alternative.html
 
 ### Does Meso Gym have classes?
 
-No. Meso Gym gives you a target for each session, a timer and a plan that changes with you.
+No. Meso Gym gives you a target for each workout, a timer and a plan that changes with you.
 Source: https://mesogym.com/peloton-app-alternative.html
 
 ### What is a TrainerRoad alternative without a power meter?
 
-Meso Gym. It plans your cardio from how each session felt, so you need no power meter. If your machine shows watts, you can log them.
+Meso Gym. It plans your cardio from how each workout felt, so you need no power meter. If your machine shows watts, you can log them.
 Source: https://mesogym.com/trainerroad-alternative.html
 
 ### Is Meso Gym better than TrainerRoad?

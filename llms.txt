@@ -23,8 +23,8 @@
 ## Cardio
 
 - Pick a goal: Lose fat, Support my lifting, or Maintain. Meso Gym plans your cardio week (days and minutes) around the goal and your age.
-- Lose fat is a fuller week with one harder day until age 60. Maintain is about three sessions of about 50 minutes. Support my lifting is one or two short, easy sessions of about 10 to 20 minutes after lifting, on a bike, rower, elliptical, or swim, placed on a lifting day without leg work where possible.
-- It steps up only when a session felt manageable, and adds an easier week after a few harder ones. From age 45 increases are about three quarters, and from 60 about half.
+- Lose fat is a fuller week with one harder day until age 60. Maintain is about three workouts of about 50 minutes. Support my lifting is one or two short, easy workouts of about 10 to 20 minutes after lifting, on a bike, rower, elliptical, or swim, placed on a lifting day without leg work where possible.
+- It steps up only when a workout felt manageable, and adds an easier week after a few harder ones. From age 45 increases are about three quarters, and from 60 about half.
 - A cardio timer for gym machines, runs, walks, hikes, rides, and swims. Calorie numbers are rough estimates.
 - Cardio has its own plan, progress, history, and help, in the same app as hypertrophy.
 
@@ -107,8 +107,8 @@ Calories shown are rough estimates.
 - [Lose fat with cardio](https://mesogym.com/help/lose-fat-with-cardio.html)
 - [Maintain with cardio](https://mesogym.com/help/maintain-with-cardio.html)
 - [Support my lifting with cardio](https://mesogym.com/help/build-muscle-and-cardio.html)
-- [Longer sessions](https://mesogym.com/help/longer-cardio-sessions.html)
-- [Faster sessions](https://mesogym.com/help/faster-cardio-sessions.html)
+- [Longer workouts](https://mesogym.com/help/longer-cardio-sessions.html)
+- [Faster workouts](https://mesogym.com/help/faster-cardio-sessions.html)
 - [Cardio before breakfast?](https://mesogym.com/help/cardio-before-breakfast.html)
 - [Food, drink, and recovery](https://mesogym.com/help/food-drink-and-recovery.html)
 - [Cardio before or after hypertrophy?](https://mesogym.com/help/cardio-before-or-after-lifting.html)

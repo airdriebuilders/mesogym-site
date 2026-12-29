@@ -65,7 +65,7 @@
   function answerWhat() {
     return {
       topic: 'what',
-      text: 'Meso Gym is an Adaptive Hypertrophy, Adaptive Cardio and Adaptive Calories app for Android, web and iPhone. The Android app is on Google Play, and the web app is at app.mesogym.com (it works in Safari on iPhone). The iPhone app is on the App Store.\n\nIt plans your training, gives every session a clear target, then uses how it went to set next week. Start with muscle, add cardio and track your food with Adaptive Calories. You always see what changed and why. You can try a 7-day Pro trial on the Individual plan, or try the demo first.',
+      text: 'Meso Gym is an Adaptive Hypertrophy, Adaptive Cardio and Adaptive Calories app for Android, web and iPhone. The Android app is on Google Play, and the web app is at app.mesogym.com (it works in Safari on iPhone). The iPhone app is on the App Store.\n\nIt plans your training, gives every workout a clear target, then uses how it went to set next week. Start with muscle, add cardio and track your food with Adaptive Calories. You always see what changed and why. You can try a 7-day Pro trial on the Individual plan, or try the demo first.',
       links: [{ href: '/', label: 'Home' }, { href: '/try-demo.html', label: 'Try the demo' }, { href: '/download.html', label: 'Download' }]
     };
   }
@@ -176,7 +176,7 @@
     return [
       'PT Starter (you plus up to 4 clients): ' + amt(snap, t.pt_starter.monthly) + ' a month or ' + amt(snap, t.pt_starter.yearly) + ' a year.',
       'Pro Trainer (you plus up to 9 clients): ' + amt(snap, t.pt_pro.monthly) + ' a month or ' + amt(snap, t.pt_pro.yearly) + ' a year.',
-      'Studio (up to 3 trainers and up to 20 members): ' + amt(snap, t.pt_studio.monthly) + ' a month or ' + amt(snap, t.pt_studio.yearly) + ' a year.',
+      'Studio (up to 3 trainers and up to 19 clients): ' + amt(snap, t.pt_studio.monthly) + ' a month or ' + amt(snap, t.pt_studio.yearly) + ' a year.',
       'Small Gym (up to 100 members and 10 trainers): ' + amt(snap, t.small_gym.monthly) + ' a month or ' + amt(snap, t.small_gym.yearly) + ' a year.',
       'Large Gym (one location, over 100 members and 20 trainers): ' + amt(snap, t.large_gym.monthly) + ' a month or ' + amt(snap, t.large_gym.yearly) + ' a year.',
       'Corporate (40 trainers at each verified location) is ' + amt(snap, t.corporate.monthly) + ' a month plus ' + amt(snap, t.corporate_site.monthly) + ' per site, set up on request.'
