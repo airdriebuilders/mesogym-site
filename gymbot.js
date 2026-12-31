@@ -493,6 +493,7 @@
 
     function setOpen(v) {
       open = v;
+      if (window.MesoOverlayHistory) window.MesoOverlayHistory.set('gymbot', !!open, function () { setOpen(false); });
       document.body.classList.toggle('gymbot-open', open);
       if (open) {
         renderPanel();

@@ -146,6 +146,8 @@
     else nowLine.hidden = true;
     el.hidden = false;
     d.body.classList.add('mg-cc-open');
+    // Back dismisses the banner without granting or saving analytics consent.
+    if (w.MesoOverlayHistory) w.MesoOverlayHistory.set('cookie', true, function () { hide(); });
     pad();
     if (focus) {
       opener = d.activeElement && d.activeElement !== d.body ? d.activeElement : null;
@@ -155,6 +157,7 @@
   function hide() {
     if (!el) return;
     var had = el.contains(d.activeElement);
+    if (w.MesoOverlayHistory) w.MesoOverlayHistory.set('cookie', false);
     el.hidden = true;
     d.body.classList.remove('mg-cc-open');
     // Give focus back to Cookie Settings (or wherever it came from) instead of dropping it on the body.
