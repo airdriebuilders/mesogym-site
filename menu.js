@@ -235,7 +235,7 @@ window.addEventListener('pageshow', function (e) { if (e.persisted && document.a
   l.href='/gymbot.css?v=4';
   document.head.appendChild(l);
   var s=document.createElement('script');
-  s.src='/gymbot.js?v=10';
+  s.src='/gymbot.js?v=13';
   s.defer=true;
   document.head.appendChild(s);
 })();
