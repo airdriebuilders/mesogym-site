@@ -52,3 +52,16 @@
 .dev-search input::placeholder{color:var(--hp-sub)}
 .dev-search .dev-btn{height:48px;border-radius:999px;padding:0 22px}
 .dev-page .lp-sources li,.dev-page .lp-sources p{color:var(--hp-sub)}
+
+/* Hub pages */
+main.hub-page .lp-center{text-align:center}
+main.hub-page .dev-crumb a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:10px 8px;margin-left:-8px;box-sizing:border-box;vertical-align:middle}
+main.hub-page>p a{position:relative;display:inline-block;min-width:44px}
+main.hub-page>p:has(a){line-height:44px}
+main.hub-page>p a::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
+main.hub-page a.dev-hcard:focus-visible,main.hub-page a:focus-visible{outline:2px solid #29b6f6!important;outline-offset:3px;box-shadow:none}
+main.hub-page{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+body.mg-cc-open main.hub-page{padding-bottom:calc(96px + var(--mg-cc-h,0px) + env(safe-area-inset-bottom,0px))}
+main.hub-page>.dev-hsec:last-of-type{padding-bottom:24px}
+main.hub-page .dev-hcard{scroll-margin-top:80px;scroll-margin-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+body.mg-cc-open main.hub-page .dev-hcard{scroll-margin-bottom:calc(96px + var(--mg-cc-h,0px) + env(safe-area-inset-bottom,0px))}

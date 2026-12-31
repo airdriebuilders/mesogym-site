@@ -48,6 +48,8 @@ Prices on the website follow your browser and show in your own currency. Website
 
 ## Key pages
 
+- [Compare apps](https://mesogym.com/compare-apps.html): Compare Meso Gym with lifting, trainer and cardio apps. Find side-by-side comparisons, app roundups and a guide to switching from RP.
+- [Guides](https://mesogym.com/guides/): Read free Meso Gym guides on getting started, planning your workouts, building muscle, cardio for anyone and tracking calories.
 - [Home](https://mesogym.com/)
 - [Hypertrophy app](https://mesogym.com/hypertrophy-app.html)
 - [Cardio](https://mesogym.com/cardio.html)
