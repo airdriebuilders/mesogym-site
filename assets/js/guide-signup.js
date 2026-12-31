@@ -3,7 +3,7 @@
    While empty, the form stays in safe preview mode and never posts or swallows email addresses. */
 (function () {
   // RELEASE STEP: set to 'https://europe-west2-meso-lab-app.cloudfunctions.net/guideSignupApi/api/guide/signup' at release time.
-  var GUIDE_SIGNUP_ENDPOINT = '';
+  var GUIDE_SIGNUP_ENDPOINT = 'https://europe-west2-meso-lab-app.cloudfunctions.net/guideSignupApi/api/guide/signup';
   var form = document.getElementById('guide-signup-form');
   if (!form) return;
 
