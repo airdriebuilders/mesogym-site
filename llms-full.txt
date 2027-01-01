@@ -1,6 +1,6 @@
 # Meso Gym
 
-> Meso Gym is a hypertrophy and cardio training app for iPhone, Android and web. It plans your training, gives every workout a clear target, and uses how each workout went to set the next week. Hypertrophy comes first: mesocycles with a target weight and RIR (reps in reserve) for every set, adjusted from your pump, soreness and workload ratings. Cardio works the same way: a cardio week built around your goal (Lose fat, Support my lifting or Maintain) and your age. Personal trainers and gyms use it to coach clients and members. Built by an independent developer in the UK.
+> Meso Gym is a hypertrophy and cardio training app for iPhone, Android and web. It plans your training, gives every workout a clear target, and uses how each workout went to set the next week. Hypertrophy comes first: mesocycles with a target weight and RIR (reps in reserve) for every set, adjusted from your pump, soreness and workload ratings. Cardio works the same way: a cardio week built around your goal (Lose fat, Support my lifting, Endurance, General fitness or Speed) and your age. Personal trainers and gyms use it to coach clients and members. Built by an independent developer in the UK.
 
 ## Who it’s for
 
@@ -22,8 +22,8 @@
 
 ## Cardio
 
-- Pick a goal: Lose fat, Support my lifting, or Maintain. Meso Gym plans your cardio week (days and minutes) around the goal and your age.
-- Lose fat is a fuller week with one harder day until age 60. Maintain is about three workouts of about 50 minutes. Support my lifting is one or two short, easy workouts of about 10 to 20 minutes after lifting, on a bike, rower, elliptical, or swim, placed on a lifting day without leg work where possible.
+- Pick a goal: Lose fat, Support my lifting, Endurance, General fitness or Speed. Meso Gym plans your cardio week (days and minutes) around the goal and your age.
+- Lose fat is a fuller week with one harder day until age 60. General fitness is about three workouts of about 50 minutes. Support my lifting is one or two short, easy workouts of about 10 to 20 minutes after lifting, on a bike, rower, elliptical, or swim, placed on a lifting day without leg work where possible.
 - It steps up only when a workout felt manageable, and adds an easier week after a few harder ones. From age 45 increases are about three quarters, and from 60 about half.
 - A cardio timer for gym machines, runs, walks, hikes, rides, and swims. Calorie numbers are rough estimates.
 - Cardio has its own plan, progress, history, and help, in the same app as hypertrophy.
@@ -108,7 +108,7 @@ Each comparison page shows the date it was last checked.
 Calories shown are rough estimates.
 
 - [Lose fat with cardio](https://mesogym.com/help/lose-fat-with-cardio.html)
-- [Maintain with cardio](https://mesogym.com/help/maintain-with-cardio.html)
+- [General fitness with cardio](https://mesogym.com/help/maintain-with-cardio.html)
 - [Support my lifting with cardio](https://mesogym.com/help/build-muscle-and-cardio.html)
 - [Longer workouts](https://mesogym.com/help/longer-cardio-sessions.html)
 - [Faster workouts](https://mesogym.com/help/faster-cardio-sessions.html)
@@ -228,7 +228,7 @@ Source: https://mesogym.com/
 
 ### Does Meso Gym do cardio?
 
-Yes. It plans your cardio week around a goal (Lose fat, Support my lifting or Maintain) and your age, and steps up when a workout felt manageable.
+Yes. It plans your cardio week around a goal (Lose fat, Support my lifting, Endurance, General fitness or Speed) and your age, and steps up when a workout felt manageable.
 Source: https://mesogym.com/
 
 ### Is there a free trial?
@@ -283,12 +283,12 @@ Source: https://mesogym.com/cardio.html
 
 ### How does Meso Gym plan my cardio?
 
-Pick a goal (Lose fat, Support my lifting or Maintain), how used to cardio you are, how many days you can do and where you train. Build it for me suggests a week you can actually do, and you can change any day before you save it.
+Pick a goal (Lose fat, Support my lifting, Endurance, General fitness or Speed), how used to cardio you are, how many days you can do and where you train. Build it for me suggests a week you can actually do, and you can change any day before you save it.
 Source: https://mesogym.com/cardio.html
 
 ### How many cardio workouts will I do?
 
-It depends on your goal and age. Lose fat is three or four workouts of about 50 to 60 minutes. Maintain is three workouts of about 50 minutes. Support my lifting is one or two short, easy workouts of about 10 to 20 minutes after lifting.
+It depends on your goal and age. Lose fat is three or four workouts of about 50 to 60 minutes. General fitness is three workouts of about 50 minutes. Support my lifting is one or two short, easy workouts of about 10 to 20 minutes after lifting.
 Source: https://mesogym.com/cardio.html
 
 ### Does cardio get harder over time?
@@ -463,7 +463,7 @@ Source: https://mesogym.com/pricing.html
 
 ### What goals does Meso Gym support?
 
-Three: Hypertrophy (building muscle), Strength and Toning. Meso Gym plans and tracks your gym training for these, and it plans cardio too, around Lose fat, Maintain, or Support my lifting. It doesn’t plan diets.
+Three: Hypertrophy (building muscle), Strength and Toning. Meso Gym plans and tracks your gym training for these, and it plans cardio too, around Lose fat, General fitness or Support my lifting. It doesn’t plan diets.
 Source: https://mesogym.com/faq.html
 
 ### What are MEV and MRV?
