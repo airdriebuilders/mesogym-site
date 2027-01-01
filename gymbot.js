@@ -499,7 +499,7 @@
   function ensurePrices(cb) {
     if (pricesApi()) return cb();
     var s = document.createElement('script');
-    s.src = '/prices.js?v=13';
+    s.src = '/prices.js?v=14';
     s.onload = cb;
     s.onerror = cb;
     document.head.appendChild(s);
