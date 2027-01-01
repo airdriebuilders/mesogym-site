@@ -8,6 +8,7 @@
     'display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(8px);' +
     'transition:opacity .2s,transform .2s,visibility 0s linear .2s;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none;-webkit-user-select:none}' +
     '.mg-top.show{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s,visibility 0s}' +
+    '.mg-top.mg-footer-hidden{visibility:hidden!important;pointer-events:none}' +
     '.mg-top:hover{background:#22305a}.mg-top:focus-visible{outline:2px solid #4fc3f7;outline-offset:3px}' +
     '.mg-top svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}' +
     'body.gymbot-open .mg-top,body.menu-open .mg-top{visibility:hidden!important;pointer-events:none}' +
@@ -32,6 +33,37 @@
     b.addEventListener('mouseleave', function () { hover = false; if (shown) wake(); });
     b.addEventListener('focus', function () { if (shown) wake(); });
     b.addEventListener('blur', function () { if (shown) wake(); });
+    function avoidSocial() {
+      var footer = document.querySelector('body > footer') || document.querySelector('footer');
+      var social = footer && footer.querySelector('.social');
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      var active = false, fr, sr;
+      if (social) {
+        fr = footer.getBoundingClientRect();
+        sr = social.getBoundingClientRect();
+        active = fr.top < vh && fr.bottom > 0 && sr.width > 0;
+      }
+      if (dragging) return;
+      b.classList.remove('mg-footer-hidden');
+      if (pos) {
+        if (active) {
+          var left = sideLeft(pos.side);
+          var top = clampTop(pos.y * vh, left);
+          if (top + S > fr.top - 16) top = fr.top - S - 16;
+          if (top < 8) b.classList.add('mg-footer-hidden');
+          b.style.top = Math.max(8, top) + 'px';
+        } else place();
+        return;
+      }
+      b.style.removeProperty('bottom');
+      if (!active) return;
+      var base = parseFloat(getComputedStyle(b).bottom) || 84;
+      var raised = Math.max(fr.height + 16, vh - fr.top + 16);
+      if (raised > base) {
+        if (vh - raised - S < 64) b.classList.add('mg-footer-hidden');
+        else b.style.setProperty('bottom', raised + 'px');
+      }
+    }
     function update() {
       var vh = window.innerHeight || document.documentElement.clientHeight;
       var long = document.documentElement.scrollHeight > vh * 2.5;
@@ -42,12 +74,18 @@
         b.tabIndex = on ? 0 : -1;
         if (on) b.removeAttribute('aria-hidden'); else b.setAttribute('aria-hidden', 'true');
       }
+      avoidSocial();
     }
     var ticking = false;
     function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; update(); }); } }
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     window.addEventListener('load', update);
+    var footerEl = document.querySelector('body > footer');
+    if (footerEl) {
+      footerEl.addEventListener('toggle', avoidSocial, true);
+      if (window.ResizeObserver) new ResizeObserver(avoidSocial).observe(footerEl);
+    }
 
     // Repositionable: press and drag (touch or mouse), snaps to the nearest side on release, remembered across pages.
     var KEY = 'mg_totop_pos', pos = null, M = 22, S = 44;

@@ -235,13 +235,65 @@ window.addEventListener('pageshow', function (e) { if (e.persisted && document.a
   l.href='/gymbot.css?v=4';
   document.head.appendChild(l);
   var s=document.createElement('script');
-  s.src='/gymbot.js?v=13';
+  s.src='/gymbot.js?v=14';
   s.defer=true;
   document.head.appendChild(s);
 })();
 
 /* Back to top button on long pages (dev preview). */
-(function(){if(window.__mgTopLoading)return;window.__mgTopLoading=true;var s=document.createElement('script');s.src='/totop.js?v=3';s.defer=true;document.head.appendChild(s);})();
+(function(){if(window.__mgTopLoading)return;window.__mgTopLoading=true;var s=document.createElement('script');s.src='/totop.js?v=4';s.defer=true;document.head.appendChild(s);})();
 
 /* Store links config (App Store link). */
 (function(){if(window.__mgAppLinks)return;window.__mgAppLinks=true;var s=document.createElement('script');s.src='/app-links.js?v=1';s.defer=true;document.head.appendChild(s);})();
+
+/* Compact footer: plain headings on tablet and desktop, accordion on mobile.
+   Move the existing nodes so every heading and link exists only once. */
+(function () {
+  var groups = Array.prototype.slice.call(document.querySelectorAll('body > footer details.footer-col')).map(function (d) {
+    var div = document.createElement('div');
+    div.className = d.className;
+    return { details: d, div: div, summary: d.querySelector('summary'), heading: d.querySelector('summary h2'), list: d.querySelector('ul') };
+  });
+  if (!groups.length || !window.matchMedia) return;
+  var mq = window.matchMedia('(min-width: 700px)');
+
+  function sync() {
+    groups.forEach(function (g) {
+      var d = g.details;
+      var current = d.isConnected ? d : g.div;
+      var focused = current.contains(document.activeElement) ? document.activeElement : null;
+      if (mq.matches) {
+        d.open = true;
+        if (current !== g.div) {
+          g.div.appendChild(g.heading);
+          g.div.appendChild(g.list);
+          current.replaceWith(g.div);
+        }
+      } else if (current !== d) {
+        g.summary.appendChild(g.heading);
+        d.appendChild(g.summary);
+        d.appendChild(g.list);
+        d.open = false;
+        current.replaceWith(d);
+      }
+      if (focused && focused.isConnected && document.activeElement !== focused) {
+        var target = focused === g.summary ? null : focused;
+        if (target) target.focus({ preventScroll: true });
+      }
+    });
+  }
+
+  groups.forEach(function (g) {
+    // Protect the native control in case a toggle occurs during a breakpoint change.
+    g.summary.addEventListener('click', function (e) {
+      if (mq.matches) e.preventDefault();
+    });
+    g.details.addEventListener('toggle', function () {
+      if (mq.matches && g.details.isConnected) sync();
+    });
+  });
+  sync();
+  if (mq.addEventListener) mq.addEventListener('change', sync);
+  else if (mq.addListener) mq.addListener(sync);
+  window.addEventListener('pageshow', sync);
+})();

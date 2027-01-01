@@ -428,7 +428,44 @@
         bottom = Math.max(16, Math.round(window.innerHeight - r.top + 12));
       }
     }
-    document.documentElement.style.setProperty('--gymbot-bottom', bottom + 'px');
+    var footer = document.querySelector('body > footer');
+    var hideForFooter = false;
+    var compactBubble = document.querySelector('#gymbot-root .gymbot-bubble');
+    if (footer && footer.querySelector('.footer-inner')) {
+      var fr = footer.getBoundingClientRect();
+      if (fr.top < window.innerHeight && fr.bottom > 0) {
+        var lifted = Math.ceil(window.innerHeight - fr.top + 12);
+        // Keep the chat button clear of the compact footer when there is room above it.
+        if (window.innerHeight - lifted - 56 >= 72) bottom = Math.max(bottom, lifted);
+        else if (window.matchMedia('(max-width: 999.98px)').matches) hideForFooter = true;
+      }
+    }
+    if (document.documentElement.classList.contains('gymbot-footer-hidden') !== hideForFooter)
+      document.documentElement.classList.toggle('gymbot-footer-hidden', hideForFooter);
+
+    if (compactBubble) {
+      var wasHidden = compactBubble.hasAttribute('data-footer-hidden');
+      if (hideForFooter && !wasHidden) {
+        // Disable interaction immediately, before the opacity transition starts.
+        var hadFocus = compactBubble.contains(document.activeElement);
+        compactBubble.setAttribute('data-footer-hidden', '');
+        compactBubble.style.setProperty('pointer-events', 'none', 'important');
+        compactBubble.setAttribute('tabindex', '-1');
+        compactBubble.setAttribute('aria-hidden', 'true');
+        compactBubble.inert = true;
+        if (hadFocus) compactBubble.blur();
+      } else if (!hideForFooter && wasHidden) {
+        compactBubble.removeAttribute('data-footer-hidden');
+        compactBubble.style.removeProperty('pointer-events');
+        compactBubble.removeAttribute('tabindex');
+        compactBubble.removeAttribute('aria-hidden');
+        compactBubble.inert = false;
+      }
+    }
+
+    var next = bottom + 'px';
+    if (document.documentElement.style.getPropertyValue('--gymbot-bottom') !== next)
+      document.documentElement.style.setProperty('--gymbot-bottom', next);
   }
 
   function renderBotText(msg) {
@@ -491,6 +528,27 @@
     }
     placeBubble();
     window.addEventListener('resize', placeBubble);
+    window.addEventListener('scroll', placeBubble, { passive: true });
+    window.addEventListener('pageshow', placeBubble);
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', placeBubble);
+      window.visualViewport.addEventListener('scroll', placeBubble);
+    }
+    window.addEventListener('load', placeBubble);
+    var compactFooter = document.querySelector('body > footer');
+    if (compactFooter) {
+      compactFooter.addEventListener('toggle', placeBubble, true);
+      if (window.ResizeObserver) new ResizeObserver(placeBubble).observe(compactFooter);
+      if (window.MutationObserver) {
+        new MutationObserver(placeBubble).observe(compactFooter, {
+          subtree: true, childList: true, attributes: true, attributeFilter: ['open']
+        });
+      }
+      // Synchronize before keyboard or pointer interaction, even if a scroll update is pending.
+      ['keydown', 'pointerdown', 'focusin'].forEach(function (type) {
+        document.addEventListener(type, placeBubble, true);
+      });
+    }
     document.addEventListener('click', function () { setTimeout(function () { placeBubble(); syncMenu(); }, 50); });
     if (window.MutationObserver) {
       var mo = new MutationObserver(function () { placeBubble(); syncMenu(); });
@@ -525,8 +583,16 @@
         'aria-label': 'Open Gymbot',
         'data-testid': 'gymbot-bubble'
       }, [icon(56, true)]);
-      bubble.addEventListener('click', function () { setOpen(true); });
+      bubble.addEventListener('click', function (e) {
+        if (bubble.inert || bubble.hasAttribute('data-footer-hidden')) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          return;
+        }
+        setOpen(true);
+      });
       rootEl.appendChild(bubble);
+      placeBubble();
     }
 
     function newChat() {

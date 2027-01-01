@@ -171,10 +171,10 @@
   }
 
   function footerLink() {
-    var nav = d.querySelector('footer nav');
+    var nav = d.querySelector('footer .footer-legal') || d.querySelector('footer nav');
     if (nav && !nav.querySelector('.mg-cc-link')) {
       var b = d.createElement('button');
-      b.type = 'button'; b.className = 'mg-cc-link'; b.textContent = 'Cookie Settings';
+      b.type = 'button'; b.className = 'mg-cc-link'; b.textContent = 'Cookie settings';
       b.setAttribute('data-cookie-settings', ''); b.setAttribute('data-testid', 'footer-cookie-settings');
       nav.appendChild(b);
     }

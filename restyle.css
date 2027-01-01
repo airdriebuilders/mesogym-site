@@ -62,9 +62,6 @@ section.card.answer,section.card.switch,.lp-final,.lp-compare{background:var(--r
 
 /* Footer */
 footer{background:#03050a;border-top:0}
-footer nav{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;max-width:1200px;margin:0 auto;text-align:left}
-@media (min-width:700px){footer nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:1000px){footer nav{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
 /* Twin screenshot flip (carousel.js). Layout is the original twin; only adds a pointer and focus ring. */
 .mgf{cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none;touch-action:pan-y}
@@ -192,14 +189,7 @@ main h2,main h3{text-wrap:wrap}
 .lp-final{padding:28px 24px!important}
 .lp-final img{width:150px!important;height:auto!important}
 .lp-final>p:not(.lp-center){color:#b3bdd1!important}
-/* footer: wordmark, social row, divider, left copyright */
-body>footer::before{content:"";display:block;width:146px;height:28px;margin:0 0 24px;background:url(/assets/logo-lockup-340.webp) left center/contain no-repeat}
 body>footer{text-align:left}
-body>footer .social{justify-content:center;gap:4px!important;margin:32px 0 0!important}
-body>footer .social a{color:#b3bdd1!important}
-body>footer .social svg{width:21px;height:21px}
-body>footer>p:last-child{text-align:left!important;margin-top:24px!important;padding-top:24px;border-top:1px solid #1a2236}
-body>footer>p:last-child a{color:#4fc3f7;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
 .lp-explore ul{align-items:stretch}
 .lp-explore li a{padding:10px 12px!important;font-size:15px!important;gap:6px}
 .lp-prices .lp-price .lp-badge{width:max-content!important;max-width:100%}
@@ -329,3 +319,104 @@ html body .mg-walk :is(.mg-walk-play,.mg-walk-seek):focus-visible{outline:2px so
  html body .mg-walk-ctas{justify-content:flex-start}
 }
 html body .mg-walk-nowrap{white-space:nowrap}
+
+/* Compact footer: accordion on mobile, open columns from 700px */
+html body>footer{background:#03050a;border-top:0;padding:24px 20px 20px;text-align:left;color:var(--rs-muted);font-size:13px}
+html body>footer .footer-inner{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:0 12px;width:100%;max-width:1200px;margin:0 auto}
+html body>footer nav.footer-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:0;grid-column:1/-1;grid-row:1;max-width:none;margin:0;padding:0;text-align:left}
+html body>footer .footer-col{display:block;min-width:0;margin:0;padding:0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
+html body>footer .footer-col>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:border-box;min-height:48px;margin:0;padding:0;list-style:none;cursor:pointer;color:var(--rs-text);font-size:14px;font-weight:600;line-height:20px;user-select:none;-webkit-tap-highlight-color:transparent}
+html body>footer .footer-col>summary::-webkit-details-marker{display:none}
+html body>footer .footer-col>summary::marker{content:""}
+html body>footer .footer-col h2{margin:0;padding:0;text-align:left!important;font:inherit;color:var(--rs-text);letter-spacing:normal}
+html body>footer .footer-col>summary::after{content:"";flex:0 0 12px;width:12px;height:12px;background:var(--rs-muted);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 12%27%3E%3Cpath d=%27M2.5 4.5 6 8l3.5-3.5%27 fill=%27none%27 stroke=%27black%27 stroke-width=%271.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/12px 12px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 12%27%3E%3Cpath d=%27M2.5 4.5 6 8l3.5-3.5%27 fill=%27none%27 stroke=%27black%27 stroke-width=%271.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/12px 12px no-repeat;transition:transform 150ms ease}
+html body>footer .footer-col[open]>summary::after{transform:rotate(180deg)}
+html body>footer .footer-col ul{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px;list-style:none;margin:0;padding:0 0 8px}
+html body>footer .footer-col:not([open]) ul{display:none}
+html body>footer .footer-col li{margin:0;padding:0;list-style:none}
+html body>footer .footer-col a{display:flex;align-items:center;box-sizing:border-box;width:100%;min-width:44px;min-height:44px;margin:0;padding:0}
+html body>footer a,html body>footer .footer-legal button.mg-cc-link{color:var(--rs-muted)!important;text-decoration:none}
+html body>footer .footer-col a{font-size:13px;font-weight:400;line-height:20px}
+html body>footer .footer-bottom{display:contents}
+html body>footer .footer-legal{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin:16px 0 0;padding:0}
+html body>footer .footer-legal a,html body>footer .footer-legal button.mg-cc-link{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:44px;min-height:44px;margin:0;padding:0;border:0;background:none;font-family:inherit;font-size:12px;font-weight:400;line-height:20px;letter-spacing:normal;white-space:nowrap}
+html body>footer .footer-legal>a:first-child{justify-content:flex-start}
+html body>footer p.social{grid-column:1/-1;grid-row:3;display:flex;flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:0;margin:0 0 0 -13px;padding:0;width:max-content;max-width:calc(100% + 13px)}
+html body>footer .social a{display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;box-sizing:border-box;width:44px;height:44px;min-width:44px;margin:0;padding:0;border-radius:50%;transition:none}
+html body>footer .social svg{display:block;width:18px;height:18px}
+html body>footer .footer-logo{grid-column:1;grid-row:4;display:block;width:96px;height:18px;background:url(/assets/logo-lockup-340.webp) left center/contain no-repeat}
+html body>footer p.footer-copy{grid-column:2;grid-row:4;margin:0;padding:0;border:0;text-align:left;color:var(--rs-muted);font-size:12px;font-weight:400;line-height:20px}
+
+@media(min-width:700px){
+html body>footer{padding:32px 24px 24px}
+html body>footer nav.footer-cols{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+html body>footer .footer-col{border-bottom:0}
+html body>footer .footer-col>summary{min-height:0;margin:0 0 8px;cursor:default;font-size:13px;font-weight:600;line-height:20px}
+html body>footer div.footer-col>h2{display:block;margin:0 0 8px;font-size:13px;font-weight:600;line-height:20px;cursor:default}
+html body>footer .footer-col>summary::after{display:none}
+html body>footer .footer-col ul,html body>footer .footer-col:not([open]) ul{display:grid;grid-template-columns:minmax(0,1fr);padding:0}
+html body>footer .footer-col:not([open])::details-content{content-visibility:visible;display:block;height:auto}
+html body>footer .footer-col a{min-height:32px;min-width:0}
+}
+
+@media(min-width:700px) and (max-width:999.98px){
+html body>footer .footer-inner{grid-template-columns:96px minmax(0,1fr) 308px;column-gap:12px}
+html body>footer .footer-legal{grid-column:1 / 3;grid-row:2}
+html body>footer p.social{grid-column:3;grid-row:2;margin:16px 0 0;justify-self:end;max-width:none}
+html body>footer p.footer-copy{grid-column:2 / -1}
+}
+
+@media(min-width:1000px){
+html body>footer{padding:0}
+html body>footer .footer-inner{box-sizing:border-box;max-width:1200px;margin:0 auto;padding:48px 24px 28px;grid-template-columns:1.4fr repeat(4,minmax(0,1fr));gap:0 32px}
+html body>footer nav.footer-cols{grid-column:2 / 6;grid-row:1;gap:32px}
+html body>footer .footer-logo{grid-column:1;grid-row:1;align-self:start;width:120px;height:23px}
+html body>footer .footer-col>summary{margin-bottom:12px;line-height:16px}
+html body>footer div.footer-col>h2{margin-bottom:12px;line-height:16px}
+html body>footer p.footer-copy{line-height:16px}
+html body>footer .footer-col a{min-height:30px;font-size:14px}
+html body>footer .footer-bottom{grid-column:1/-1;grid-row:2;display:flex;justify-content:flex-start;align-items:center;gap:16px;margin:40px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+html body>footer p.footer-copy{flex:0 1 auto}
+html body>footer .footer-legal{margin:0 auto 0 0;flex-wrap:nowrap}
+html body>footer .footer-legal a,html body>footer .footer-legal button.mg-cc-link{min-width:0;min-height:36px}
+html body>footer p.social{margin:0;flex:0 0 auto;max-width:none}
+html body>footer .social a{flex:0 0 36px;width:36px;height:36px;min-width:36px}
+}
+
+html body>footer a:not(.social a):hover,html body>footer .footer-legal button.mg-cc-link:hover{color:var(--text)!important;text-decoration:underline;text-underline-offset:3px}
+html body>footer .social a:hover{color:var(--accent)!important;background:rgba(79,195,247,.1)}
+html body>footer a:focus-visible,html body>footer summary:focus-visible,html body>footer .mg-cc-link:focus-visible{outline:2px solid var(--accent-fill)!important;outline-offset:3px!important;border-radius:2px}
+@media(prefers-reduced-motion:reduce){html body>footer .footer-col>summary::after{transition:none}}
+
+/* Hide Gymbot if a tall footer leaves no room above it. */
+@media(max-width:699.98px){html.gymbot-footer-hidden #gymbot-root .gymbot-bubble{visibility:hidden!important;pointer-events:none!important}}
+
+/* Design polish */
+html body>footer .footer-notice{white-space:nowrap}
+@media(max-width:699.98px){
+html body>footer .footer-col li:last-child:nth-child(odd){grid-column:1 / -1}
+}
+@media(max-width:383.98px){
+html body>footer .footer-legal{gap:0 12px}
+}
+@media(max-width:999.98px){
+html body>footer .footer-logo,html body>footer p.footer-copy{margin-top:8px}
+#gymbot-root .gymbot-bubble{transition:opacity .15s ease,visibility 0s}
+html.gymbot-footer-hidden #gymbot-root .gymbot-bubble{opacity:0;transition:opacity .15s ease,visibility 0s linear .15s}
+}
+@media(prefers-reduced-motion:reduce){
+#gymbot-root .gymbot-bubble,html.gymbot-footer-hidden #gymbot-root .gymbot-bubble{transition:none}
+}
+@media(min-width:1000px){
+html body>footer p.footer-copy-extended{flex:0 1 376px;text-wrap:balance}
+}
+@media(min-width:1000px) and (max-width:1023.98px){
+html body>footer .footer-bottom:has(.footer-copy-extended){gap:12px}
+html body>footer .footer-bottom:has(.footer-copy-extended) .footer-legal{gap:0 10px}
+}
+
+/* Disable Gymbot immediately when its fade-out begins, and re-enable it on fade-in. */
+#gymbot-root .gymbot-bubble[data-footer-hidden]{pointer-events:none!important;opacity:0}
+@media(max-width:999.98px){
+html.gymbot-footer-hidden #gymbot-root .gymbot-bubble{visibility:hidden!important;pointer-events:none!important;opacity:0}
+}
