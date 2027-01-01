@@ -1,35 +1,9 @@
 /* Local-currency prices. No network calls: country comes from navigator.languages, then the time zone. Default USD. Nov 5 (audit W-030): keep locale guess; currency picker must show in the first screen of every price block. */
 if (window.MesoGymPrices) {} else (function(){
-var P={USD:['$',14,80,34,200],GBP:['£',10,60,25,150],AUD:['A$',20,115,48,290],CAD:['C$',19,113,47,285],NZD:['NZ$',24,145,59,360]};
+var P={USD:['$',14,80,34,200],GBP:['£',10,60,25,150],AUD:['A$',20,119,48,290],CAD:['C$',19,119,47,289],NZD:['NZ$',24,149,59,369]};
 /* Website prices (app.mesogym.com/subscribe): Individual m/y, Family m/y, PT from. Keep in sync with functions/src/plans.ts in the app repo. */
 var W={"USD":[12,72,30,180,35],"GBP":[9,54,23,135,25],"AUD":[18,103,43,261,50],"CAD":[17,101,42,256,48],"NZD":[21,130,53,324,60]},WK={im:0,iy:1,fm:2,fy:3,pt:4};
 var PT={"USD":{"pt_starter":[35,210],"pt_pro":[67,403],"pt_studio":[126,756],"small_gym":[251,1506],"large_gym":[363,2178],"corporate":[489,2934],"corporate_site":[244,1464]},"GBP":{"pt_starter":[25,150],"pt_pro":[48,288],"pt_studio":[90,540],"small_gym":[180,1080],"large_gym":[260,1560],"corporate":[350,2100],"corporate_site":[175,1050]},"AUD":{"pt_starter":[50,300],"pt_pro":[96,576],"pt_studio":[180,1081],"small_gym":[360,2160],"large_gym":[520,3120],"corporate":[700,4200],"corporate_site":[350,2100]},"CAD":{"pt_starter":[48,285],"pt_pro":[91,547],"pt_studio":[171,1026],"small_gym":[341,2046],"large_gym":[493,2958],"corporate":[664,3984],"corporate_site":[332,1992]},"NZD":{"pt_starter":[60,360],"pt_pro":[115,692],"pt_studio":[216,1297],"small_gym":[431,2586],"large_gym":[623,3738],"corporate":[839,5034],"corporate_site":[419,2514]}};
-/* Jan 1 2027: these yearly in-app prices differ between Google Play and the App Store. P holds the lower Google Play price. */
-var STORE_VARIES={CAD:['py','fy'],AUD:['py'],NZD:['py','fy']};
-/* App Store yearly prices where the stores differ. Direct comparisons show both store prices without "from". */
-var APPLE_PRICES={CAD:{py:119,fy:289},AUD:{py:119},NZD:{py:149,fy:369}};
-function varies(cur,k){return !!STORE_VARIES[cur]&&STORE_VARIES[cur].indexOf(k)>=0}
-function startsPriceLine(el){
-  var n=el;
-  while(n&&n.nodeType===1){
-    var parent=n.parentElement;
-    var display=window.getComputedStyle?getComputedStyle(n).display:'inline';
-    var parentDisplay=parent&&window.getComputedStyle?getComputedStyle(parent).display:'';
-    if(/(^|-)(flex|grid)$/.test(parentDisplay))return true;
-    if(display!=='inline'&&display!=='contents'&&display!=='none')return true;
-    if(/^(P|DIV|TD|TH|LI|DD|DT|H[1-6])$/.test(n.tagName))return true;
-    for(var prev=n.previousSibling;prev;prev=prev.previousSibling){
-      if(prev.nodeType===3&&prev.textContent.trim())return false;
-      if(prev.nodeType===1){
-        if(prev.tagName==='BR')return true;
-        if(prev.tagName.toLowerCase()==='svg'||prev.getAttribute('aria-hidden')==='true')continue;
-        if(prev.textContent.trim())return false;
-      }
-    }
-    n=parent;
-  }
-  return true;
-}
 var K={pm:1,py:2,fm:3,fy:4},C={US:'USD',GB:'GBP',UK:'GBP',AU:'AUD',CA:'CAD',NZ:'NZD'};
 var CA=['Toronto','Vancouver','Edmonton','Winnipeg','Halifax','Regina','St_Johns'];
 /* Competitor prices per currency, from each app's App Store listing (checked 29 Oct 2026). [monthly, yearly]; null = not verified. Missing currency = not verified: [data-comp-block] hides, [data-comp-none] shows. */
@@ -48,42 +22,7 @@ function detect(){
 /* Nov 27 2026: key renamed from mesolab-currency; an old saved choice is moved across once. */
 function get(){try{var s=localStorage.getItem('mesogym-currency');if(!s){s=localStorage.getItem('mesolab-currency');if(s){localStorage.setItem('mesogym-currency',s);localStorage.removeItem('mesolab-currency')}}if(P[s])return s}catch(e){}return detect();}
 function apply(cur){var p=P[cur];
-  document.querySelectorAll('[data-price-connector]').forEach(function(el){
-    var price=el.nextElementSibling;
-    var k=price&&price.getAttribute('data-price');
-    el.textContent=k&&varies(cur,k)?', ':' for ';
-  });
-  document.querySelectorAll('[data-price]').forEach(function(el){
-    var k=el.getAttribute('data-price'),prefix=varies(cur,k)?(startsPriceLine(el)?'From\u00a0':'from\u00a0'):'',value=p[0]+money(p[K[k]]);
-    /* Keep "from" readable before a struck-through app price. */
-    if(el.hasAttribute('data-price-compare')){
-      var stores=el.nextElementSibling;
-      if(stores&&!stores.hasAttribute('data-price-stores'))stores=null;
-      if(stores){
-        var original=stores.hasAttribute('data-price-original')?stores.getAttribute('data-price-original'):null;
-        if(original===null){original=stores.textContent;stores.setAttribute('data-price-original',original);}
-      }
-      if(varies(cur,k)){
-        var apple=p[0]+money(APPLE_PRICES[cur][k]);
-        if(stores){
-          el.textContent=value;
-          stores.textContent=original+' on Google Play and '+apple+' on the App Store';
-        }else el.textContent=value+' on Google Play and '+apple+' on the App Store';
-      }else{
-        el.textContent=value;
-        if(stores)stores.textContent=original;
-      }
-      if(stores&&stores.hasAttribute('data-price-stores-comma')){
-        var join=stores.nextElementSibling;
-        if(join)join.textContent=varies(cur,k)?', and ':' and ';
-      }
-    }else if(el.tagName==='S'&&el.parentNode){
-      var prev=el.previousSibling;
-      if(prev&&prev.nodeType===1&&prev.getAttribute('data-price-prefix')!==null)el.parentNode.removeChild(prev);
-      el.textContent=value;
-      if(prefix){var span=document.createElement('span');span.setAttribute('data-price-prefix','');span.textContent=prefix;el.parentNode.insertBefore(span,el);}
-    }else el.textContent=prefix+value;
-  });
+  document.querySelectorAll('[data-price]').forEach(function(el){el.textContent=p[0]+money(p[K[el.getAttribute('data-price')]])});
   document.querySelectorAll('[data-web]').forEach(function(el){el.textContent=p[0]+money(W[cur][WK[el.getAttribute('data-web')]])});
   document.querySelectorAll('[data-save]').forEach(function(el){var k=el.getAttribute('data-save'),w=W[cur][WK[k]],a=p[{im:1,iy:2,fm:3,fy:4}[k]];el.textContent='Save '+Math.floor(100*(1-w/a)+1e-9)+'%'});
   document.querySelectorAll('[data-pt]').forEach(function(el){var k=el.getAttribute('data-pt').split(':');el.textContent=p[0]+money(PT[cur][k[0]][+k[1]])});
@@ -109,7 +48,6 @@ function snapshot(cur){
     currency:cur,
     symbol:p[0],
     store:{individualMonthly:p[1],individualYearly:p[2],familyMonthly:p[3],familyYearly:p[4]},
-    storeVaries:{individualYearly:varies(cur,'py'),familyYearly:varies(cur,'fy')},
     website:{individualMonthly:w[0],individualYearly:w[1],familyMonthly:w[2],familyYearly:w[3],trainerFrom:w[4]},
     trainer:{
       pt_starter:{monthly:pt.pt_starter[0],yearly:pt.pt_starter[1]},

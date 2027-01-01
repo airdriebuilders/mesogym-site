@@ -62,12 +62,6 @@
     return s + m;
   }
 
-  function storeYearly(snap, key) {
-    var text = amt(snap, snap.store[key]);
-    if (snap.storeVaries && snap.storeVaries[key] && typeof snap.store[key] === 'number') return 'from ' + text;
-    return text;
-  }
-
   function answerWhat() {
     return {
       topic: 'what',
@@ -215,7 +209,7 @@
     if (named === 'family') {
       parts.push('Family is ' + amt(snap, w.familyMonthly) + ' a month or ' + amt(snap, w.familyYearly) + ' a year on our website, for up to 5 people (you plus 4), each with their own account and program. There is no trial on Family. Website prices are cheaper than in the app.');
     } else if (named === 'individual') {
-      parts.push('Individual is ' + amt(snap, w.individualMonthly) + ' a month or ' + amt(snap, w.individualYearly) + ' a year on our website, with a 7-day Pro trial. Website prices are cheaper than in the app. In the app, Individual is ' + amt(snap, snap.store.individualMonthly) + ' a month or ' + storeYearly(snap, 'individualYearly') + ' a year.');
+      parts.push('Individual is ' + amt(snap, w.individualMonthly) + ' a month or ' + amt(snap, w.individualYearly) + ' a year on our website, with a 7-day Pro trial. Website prices are cheaper than in the app. In the app, Individual is ' + amt(snap, snap.store.individualMonthly) + ' a month or ' + amt(snap, snap.store.individualYearly) + ' a year.');
     } else if (named === 'pt_starter' || named === 'pt_pro' || named === 'studio' || named === 'small_gym' || named === 'large_gym' || named === 'corporate' || named === 'gyms' || named === 'trainers') {
       parts.push('Trainer and gym plans are sold on our website only, start straight away with no trial, and every client or member gets Meso Gym Pro.');
       parts.push(planLines(snap));
@@ -224,7 +218,7 @@
       parts.push('Trainer and gym plans are sold on our website only, with no trial:\n' + planLines(snap));
     }
     if (has(t, /\bin the app\b|\bapp store\b|\bgoogle play\b|\bstore price/)) {
-      parts.push('In the app, Individual is ' + amt(snap, snap.store.individualMonthly) + ' a month or ' + storeYearly(snap, 'individualYearly') + ' a year, and Family is ' + amt(snap, snap.store.familyMonthly) + ' a month or ' + storeYearly(snap, 'familyYearly') + ' a year.');
+      parts.push('In the app, Individual is ' + amt(snap, snap.store.individualMonthly) + ' a month or ' + amt(snap, snap.store.individualYearly) + ' a year, and Family is ' + amt(snap, snap.store.familyMonthly) + ' a month or ' + amt(snap, snap.store.familyYearly) + ' a year.');
     }
     var links = [{ href: '/pricing.html', label: 'Pricing' }, { href: '/plans.html', label: 'All plans' }];
     if (named === 'family') links.push({ href: '/family-plan.html', label: 'Family plan' });
@@ -505,7 +499,7 @@
   function ensurePrices(cb) {
     if (pricesApi()) return cb();
     var s = document.createElement('script');
-    s.src = '/prices.js?v=12';
+    s.src = '/prices.js?v=13';
     s.onload = cb;
     s.onerror = cb;
     document.head.appendChild(s);
